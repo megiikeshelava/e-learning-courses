@@ -1,0 +1,169 @@
+
+:root{
+    /* typography */
+
+    --heading-1: 54px;
+    --heading-2: 48px;
+    --heading-3: 30px;
+    --heading-4: 24px;
+    --heading-5: 22px;
+    --base: 16px;
+    --caption: 12px;
+    --primary-radius: 80px;
+
+    /* fonts */
+
+    --font-nunito: "Nunito Sans", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+
+    /* colors */
+
+    --primary-bg: #49BBBD;
+    --light-00: white;
+    --dark-00: black;
+}
+
+
+
+/* utility classes */
+.bold-700 {
+    font-weight: 700;
+}
+
+.bold-600 {
+    font-weight: 600;
+}
+
+.bold-500 {
+    font-weight: 500;
+}
+
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+.d-flex {
+    display: flex;
+}
+
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.text-align {
+    text-align: center;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.gap-30 {
+    gap: 30px;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+.gap-100 {
+    gap: 100px;
+}
+
+.gap-16 {
+    gap: 16px;
+}
+
+.gap-80 {
+    gap: 80px;
+}
+
+.gap-40 {
+    gap: 40px;
+}
+
+
+.lh-160 {
+    line-height: 160%;
+}
+
+.lh-150 {
+    line-height: 150%;
+}
+
+.lh-140 {
+    line-height: 140%;
+}
+
+.lh-180 {
+    line-height: 180%;
+}
+
+.lh-120 {
+    line-height: 120%;
+}
+
+.lh-110 {
+    line-height: 110%;
+}
+
+
+
+.container{
+    max-width: 1665px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header{
+    padding-block: 30px;
+    background-color: var(--primary-bg);
+    font-size: var(--heading-5);
+    color: var(--light-00);
+    font-family: var(--font-poppins);
+    letter-spacing: 2%;
+
+
+    nav{
+        ul{
+            gap: 80px;
+            li{
+                a{
+                    padding: 8px 12px;
+                }
+            }
+        }
+    }
+
+    .cta-wrapper{
+        margin-left: 80px;
+        gap: 26px;
+
+        a{
+            padding:1rem 2rem;
+            border-radius: var(--primary-radius);
+            box-shadow: 0 20px 24px 0 #00000008;
+
+            &:first-of-type{
+                color: #5B5B5B;
+                background-color: var(--light-00);
+            }
+
+            &:last-of-type{
+                color: var(--light-00);
+                background-color: #FFFFFF4D;
+            }
+        }
+    }
+}
