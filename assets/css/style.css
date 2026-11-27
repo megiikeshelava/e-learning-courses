@@ -167,3 +167,9 @@ header{
         }
     }
 }
+
+section.hero{
+    height: 975px;
+    background-color: var(--primary-bg);
+    clip-path: ellipse(100% 85% at 50% 15%);
+}
