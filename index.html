@@ -1,121 +1,953 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- poppins -->
+    <title>TOTC — E-Learning Platform</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
-    <!-- nunito sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>E-learning Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
-    <header class="">
-        <div class="container d-flex justify-between align-center">
-            <div class="logo">
-                <a href="index.html">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="114" height="83" viewBox="0 0 114 83" fill="none">
+    <!-- Top Teal Curved Band: Header & Hero -->
+    <div class="hero-band">
+        <header class="header">
+            <div class="container flex align-center justify-between gap-20 position-relative">
+                <a href="#" class="header__logo flex align-center" aria-label="TOTC Home">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="114" height="83" viewBox="0 0 114 83" fill="none" aria-hidden="true">
                         <mask id="stroke0_14_443" fill="white">
-                            <path
-                                d="M37.2574 4.24264C39.6005 1.8995 43.3995 1.8995 45.7426 4.24264L78.7574 37.2574C81.1005 39.6005 81.1005 43.3995 78.7574 45.7426L45.7426 78.7574C43.3995 81.1005 39.6005 81.1005 37.2574 78.7574L4.24264 45.7426C1.8995 43.3995 1.8995 39.6005 4.24264 37.2574L37.2574 4.24264Z" />
+                            <path d="M37.2574 4.24264C39.6005 1.8995 43.3995 1.8995 45.7426 4.24264L78.7574 37.2574C81.1005 39.6005 81.1005 43.3995 78.7574 45.7426L45.7426 78.7574C43.3995 81.1005 39.6005 81.1005 37.2574 78.7574L4.24264 45.7426C1.8995 43.3995 1.8995 39.6005 4.24264 37.2574L37.2574 4.24264Z" />
                         </mask>
-                        <path
-                            d="M4.24264 45.7426L37.2574 78.7574C39.6005 81.1005 43.3995 81.1005 45.7426 78.7574L78.7574 45.7426C81.1005 43.3995 81.1005 39.6005 78.7574 37.2574L45.7426 4.24264C43.3995 1.8995 39.6005 1.8995 37.2574 4.24264L4.24264 37.2574C1.8995 39.6005 1.8995 43.3995 4.24264 45.7426Z"
-                            stroke-width="4" stroke="#00FFF0" mask="url(#stroke0_14_443)" />
-                        <path
-                            d="M40.144 29.536V33.92H34.192V52H28.72V33.92H22.768V29.536H40.144ZM54.7943 52.224C52.6823 52.224 50.7409 51.7333 48.9703 50.752C47.2209 49.7707 45.8236 48.4053 44.7783 46.656C43.7543 44.8853 43.2423 42.9013 43.2423 40.704C43.2423 38.5067 43.7543 36.5333 44.7783 34.784C45.8236 33.0347 47.2209 31.6693 48.9703 30.688C50.7409 29.7067 52.6823 29.216 54.7943 29.216C56.9062 29.216 58.8369 29.7067 60.5863 30.688C62.3569 31.6693 63.7436 33.0347 64.7463 34.784C65.7703 36.5333 66.2822 38.5067 66.2822 40.704C66.2822 42.9013 65.7703 44.8853 64.7463 46.656C63.7223 48.4053 62.3356 49.7707 60.5863 50.752C58.8369 51.7333 56.9062 52.224 54.7943 52.224ZM54.7943 47.232C56.5863 47.232 58.0156 46.6347 59.0823 45.44C60.1702 44.2453 60.7143 42.6667 60.7143 40.704C60.7143 38.72 60.1702 37.1413 59.0823 35.968C58.0156 34.7733 56.5863 34.176 54.7943 34.176C52.9809 34.176 51.5303 34.7627 50.4423 35.936C49.3756 37.1093 48.8423 38.6987 48.8423 40.704C48.8423 42.688 49.3756 44.2773 50.4423 45.472C51.5303 46.6453 52.9809 47.232 54.7943 47.232ZM86.7665 29.536V33.92H80.8145V52H75.3425V33.92H69.3905V29.536H86.7665ZM89.8647 40.736C89.8647 38.5173 90.3447 36.544 91.3047 34.816C92.2647 33.0667 93.5981 31.712 95.3047 30.752C97.0327 29.7707 98.9847 29.28 101.161 29.28C103.827 29.28 106.11 29.984 108.009 31.392C109.907 32.8 111.177 34.72 111.817 37.152H105.801C105.353 36.2133 104.713 35.4987 103.881 35.008C103.07 34.5173 102.142 34.272 101.097 34.272C99.4114 34.272 98.0461 34.8587 97.0007 36.032C95.9554 37.2053 95.4327 38.7733 95.4327 40.736C95.4327 42.6987 95.9554 44.2667 97.0007 45.44C98.0461 46.6133 99.4114 47.2 101.097 47.2C102.142 47.2 103.07 46.9547 103.881 46.464C104.713 45.9733 105.353 45.2587 105.801 44.32H111.817C111.177 46.752 109.907 48.672 108.009 50.08C106.11 51.4667 103.827 52.16 101.161 52.16C98.9847 52.16 97.0327 51.68 95.3047 50.72C93.5981 49.7387 92.2647 48.384 91.3047 46.656C90.3447 44.928 89.8647 42.9547 89.8647 40.736Z"
-                            fill="white" />
+                        <path d="M4.24264 45.7426L37.2574 78.7574C39.6005 81.1005 43.3995 81.1005 45.7426 78.7574L78.7574 45.7426C81.1005 39.6005 81.1005 39.6005 78.7574 37.2574L45.7426 4.24264C43.3995 1.8995 39.6005 1.8995 37.2574 4.24264L4.24264 37.2574C1.8995 39.6005 1.8995 43.3995 4.24264 45.7426Z" stroke-width="4" stroke="#00FFF0" mask="url(#stroke0_14_443)" />
+                        <path d="M40.144 29.536V33.92H34.192V52H28.72V33.92H22.768V29.536H40.144ZM54.7943 52.224C52.6823 52.224 50.7409 51.7333 48.9703 50.752C47.2209 49.7707 45.8236 48.4053 44.7783 46.656C43.7543 44.8853 43.2423 42.9013 43.2423 40.704C43.2423 38.5067 43.7543 36.5333 44.7783 34.784C45.8236 33.0347 47.2209 31.6693 48.9703 30.688C50.7409 29.7067 52.6823 29.216 54.7943 29.216C56.9062 29.216 58.8369 29.7067 60.5863 30.688C62.3569 31.6693 63.7436 33.0347 64.7463 34.784C65.7703 36.5333 66.2822 38.5067 66.2822 40.704C66.2822 42.9013 65.7703 44.8853 64.7463 46.656C63.7223 48.4053 62.3356 49.7707 60.5863 50.752C58.8369 51.7333 56.9062 52.224 54.7943 52.224ZM54.7943 47.232C56.5863 47.232 58.0156 46.6347 59.0823 45.44C60.1702 44.2453 60.7143 42.6667 60.7143 40.704C60.7143 38.72 60.1702 37.1413 59.0823 35.968C58.0156 34.7733 56.5863 34.176 54.7943 34.176C52.9809 34.176 51.5303 34.7627 50.4423 35.936C49.3756 37.1093 48.8423 38.6987 48.8423 40.704C48.8423 42.688 49.3756 44.2773 50.4423 45.472C51.5303 46.6453 52.9809 47.232 54.7943 47.232ZM86.7665 29.536V33.92H80.8145V52H75.3425V33.92H69.3905V29.536H86.7665ZM89.8647 40.736C89.8647 38.5173 90.3447 36.544 91.3047 34.816C92.2647 33.0667 93.5981 31.712 95.3047 30.752C97.0327 29.7707 98.9847 29.28 101.161 29.28C103.827 29.28 106.11 29.984 108.009 31.392C109.907 32.8 111.177 34.72 111.817 37.152H105.801C105.353 36.2133 104.713 35.4987 103.881 35.008C103.07 34.5173 102.142 34.272 101.097 34.272C99.4114 34.272 98.0461 34.8587 97.0007 36.032C95.9554 37.2053 95.4327 38.7733 95.4327 40.736C95.4327 42.6987 95.9554 44.2667 97.0007 45.44C98.0461 46.6133 99.4114 47.2 101.097 47.2C102.142 47.2 103.07 46.9547 103.881 46.464C104.713 45.9733 105.353 45.2587 105.801 44.32H111.817C111.177 46.752 109.907 48.672 108.009 50.08C106.11 51.4667 103.827 52.16 101.161 52.16C98.9847 52.16 97.0327 51.68 95.3047 50.72C93.5981 49.7387 92.2647 48.384 91.3047 46.656C90.3447 44.928 89.8647 42.9547 89.8647 40.736Z" fill="white" />
                     </svg>
                 </a>
-            </div>
-            <div class="d-flex align-center">
-                <nav>
-                    <ul class="d-flex align-center">
-                        <li><a href="">Home</a></li>
-                        <li><a href="">Courses</a></li>
-                        <li><a href="">Careers</a></li>
-                        <li><a href="">Blog</a></li>
-                        <li><a href="">Courses</a></li>
-                    </ul>
-                </nav>
-                <div class="cta-wrapper d-flex align-center">
-                    <a href="" class="bold-500">Login</a>
-                    <a href="" class="bold-500">Sign up</a>
+
+                <input type="checkbox" id="nav-toggle" class="header__toggle-input" aria-label="Toggle navigation menu">
+                <label for="nav-toggle" class="header__toggle flex flex-column justify-center align-center" aria-hidden="true">
+                    <span class="header__toggle-bar"></span>
+                    <span class="header__toggle-bar"></span>
+                    <span class="header__toggle-bar"></span>
+                </label>
+
+                <div class="header__menu flex align-center">
+                    <nav class="header__nav flex align-center" aria-label="Primary Navigation">
+                        <a href="#" class="header__link">Home</a>
+                        <a href="#courses" class="header__link">Courses</a>
+                        <a href="#features" class="header__link">Careers</a>
+                        <a href="#news" class="header__link">Blog</a>
+                        <a href="#about" class="header__link">About Us</a>
+                    </nav>
+
+                    <div class="header__actions flex align-center">
+                        <a href="#footer" class="btn btn--light">Login</a>
+                        <a href="#footer" class="btn btn--glass">Sign Up</a>
+                    </div>
                 </div>
             </div>
-        </div>
-    </header>
-    <main>
-        <section class="hero relative">
-            <div class="container">
-                <div class="d-flex gap-60">
-                    <div class="content">
-                        <h1 class="bold-700 lh-140"><span>Studying</span> Online is now much easier</h1>
-                        <p class="lh-160">TOTC is an interesting platform that will teach you in more an interactive way
-                        </p>
-                        <div class="buttons-wrapper d-flex align-center">
-                            <a href="#" class="shadow">join for free</a>
-                            <a href="#" class="d-flex align-center">
-                                <svg class="play-icon shadow" xmlns="http://www.w3.org/2000/svg" width="80" height="80"
-                                    viewBox="58 40 80 80" fill="none">
-                                    <g filter="url(#filter0_d_10_1082)">
-                                        <circle cx="98" cy="80" r="40" fill="white" />
-                                    </g>
-                                    <path
-                                        d="M112.575 79.8097C113.221 80.1983 113.221 81.135 112.575 81.5236L91.5154 94.1891C90.8489 94.5899 90 94.1099 90 93.3321L90 68.0012C90 67.2235 90.8489 66.7434 91.5154 67.1443L112.575 79.8097Z"
-                                        fill="#23BDEE" />
-                                    <defs>
-                                        <filter id="filter0_d_10_1082" x="0" y="0" width="200" height="200"
-                                            filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                            <feFlood flood-opacity="0" result="BackgroundImageFix" />
-                                            <feColorMatrix in="SourceAlpha" type="matrix"
-                                                values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
-                                            <feOffset dx="2" dy="20" />
-                                            <feGaussianBlur stdDeviation="30" />
-                                            <feColorMatrix type="matrix"
-                                                values="0 0 0 0 0.239854 0 0 0 0 0.607896 0 0 0 0 0.725 0 0 0 0.1 0" />
-                                            <feBlend mode="normal" in2="BackgroundImageFix"
-                                                result="effect1_dropShadow_10_1082" />
-                                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_10_1082"
-                                                result="shape" />
-                                        </filter>
-                                    </defs>
+        </header>
+
+        <section class="hero">
+            <div class="container hero__container flex align-center justify-between gap-40">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span class="hero__highlight">Studying</span> Online is now much easier
+                    </h1>
+                    <p class="hero__description">
+                        TOTC is an interesting platform that will teach you in more an interactive way
+                    </p>
+
+                    <div class="hero__actions flex align-center flex-wrap gap-30">
+                        <a href="#about" class="btn btn--hero">Join for free</a>
+                        <a href="#classroom" class="hero__video-link flex align-center gap-20">
+                            <span class="hero__play-btn flex align-center justify-center" aria-hidden="true">
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18.5 9.40192C20.5 10.5566 20.5 13.4434 18.5 14.5981L5 22.3923C3 23.547 0.5 22.1036 0.5 19.7942L0.5 4.20577C0.5 1.89637 3 0.452997 5 1.6077L18.5 9.40192Z" fill="#23BDEE"/>
                                 </svg>
-                                Watch how it works
-                            </a>
+                            </span>
+                            <span class="hero__video-text">Watch how it works</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__media position-relative flex justify-center align-end">
+                    <figure class="hero__figure">
+                        <img
+                            src="assets/photos/lovely-teenage-girl-with-curly-hair-posing-yellow-tshirt.webp"
+                            alt="Smiling student holding red and white notebooks"
+                            class="hero__image"
+                        >
+                    </figure>
+
+                    <div class="hero-card hero-card--students flex align-center gap-20 position-absolute">
+                        <span class="hero-card__icon hero-card__icon--cyan flex align-center justify-center" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="4" width="18" height="17" rx="3" stroke="white" stroke-width="2"/>
+                                <path d="M3 9H21" stroke="white" stroke-width="2"/>
+                                <path d="M8 2V5M16 2V5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="8.5" cy="13.5" r="1" fill="white"/>
+                                <circle cx="12" cy="13.5" r="1" fill="white"/>
+                                <circle cx="15.5" cy="13.5" r="1" fill="white"/>
+                                <circle cx="8.5" cy="17" r="1" fill="white"/>
+                                <circle cx="12" cy="17" r="1" fill="white"/>
+                            </svg>
+                        </span>
+                        <div class="hero-card__body">
+                            <p class="hero-card__value">250k</p>
+                            <p class="hero-card__label">Assisted Student</p>
                         </div>
                     </div>
-                    <div class="statistics lh-180">
-                        <div class="d-flex gap-32 align-center">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="none" viewBox="0 0 50 50"><rect width="50" height="50" fill="#23bdee" rx="8"/><g fill="#fff" clip-path="url(#a)"><path d="M18.125 11.25a.98.98 0 0 0-.982.982v1.964h1.964v-1.964a.98.98 0 0 0-.982-.982m13.75 0a.98.98 0 0 0-.982.982v1.964h1.964v-1.964a.98.98 0 0 0-.982-.982m3.929 2.946h-2.947v3.929a.982.982 0 1 1-1.964 0v-3.929H19.107v3.929a.982.982 0 1 1-1.964 0v-3.929h-2.947a2.946 2.946 0 0 0-2.946 2.947v18.66a2.946 2.946 0 0 0 2.946 2.947h21.608a2.946 2.946 0 0 0 2.946-2.946V17.143a2.946 2.946 0 0 0-2.946-2.947m.982 21.608c0 .542-.44.982-.983.982H14.197a.98.98 0 0 1-.982-.982V23.036h23.572z"/><path d="M19.108 25h-1.965a.982.982 0 0 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m6.875 0h-1.965a.982.982 0 0 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m6.875 0h-1.965a.982.982 0 0 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m-13.75 3.929h-1.965a.982.982 0 0 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m6.875 0h-1.965a.982.982 0 0 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m6.875 0h-1.965a.982.982 0 0 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m-13.75 3.928h-1.965a.982.982 0 1 0 0 1.964h1.965a.982.982 0 1 0 0-1.964m6.875 0h-1.965a.982.982 0 1 0 0 1.965h1.965a.982.982 0 0 0 0-1.965m6.875 0h-1.965a.982.982 0 1 0 0 1.965h1.965a.982.982 0 0 0 0-1.965"/></g><defs><clipPath id="a"><path fill="#fff" d="M11.25 11.25h27.5v27.5h-27.5z"/></clipPath></defs></svg>
-                            <div>
-                                <h6 class="bold-700">250k</h6>
-                                <p class="bold-600">Assisted Student</p>
+
+                    <div class="hero-badge position-absolute flex align-center justify-center" aria-hidden="true">
+                        <div class="hero-badge__inner flex align-center justify-center">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="2" y="2" width="24" height="24" rx="4" fill="white"/>
+                                <rect x="7" y="13" width="3" height="8" rx="1" fill="#F25471"/>
+                                <rect x="12.5" y="8" width="3" height="13" rx="1" fill="#F25471"/>
+                                <rect x="18" y="11" width="3" height="10" rx="1" fill="#F25471"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="hero-card hero-card--congrats flex align-center gap-20 position-absolute">
+                        <span class="hero-card__icon hero-card__icon--orange flex align-center justify-center" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="white" stroke-width="2"/>
+                                <path d="M4 7L12 13L20 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                        <div class="hero-card__body">
+                            <p class="hero-card__value">Congratulations</p>
+                            <p class="hero-card__label">Your admission completed</p>
+                        </div>
+                        <span class="hero-card__check flex align-center justify-center position-absolute" aria-hidden="true">
+                            <svg width="11" height="9" viewBox="0 0 11 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1.5 4.5L4.2 7.2L9.5 1.8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+
+                    <div class="hero-card hero-card--class position-absolute">
+                        <div class="flex align-center gap-20">
+                            <div class="hero-card__avatar-wrap position-relative">
+                                <img src="assets/photos/avatar-ux-class.jpg" alt="Instructor portrait" class="hero-card__avatar">
+                                <span class="hero-card__status position-absolute" aria-hidden="true"></span>
+                            </div>
+                            <div class="hero-card__body">
+                                <p class="hero-card__value">User Experience Class</p>
+                                <p class="hero-card__label">Today at 12.00 PM</p>
                             </div>
                         </div>
-                        <div></div>
-                        <div></div>
-                        <div></div>
+                        <div class="hero-card__footer flex justify-center">
+                            <a href="#courses" class="btn btn--coral">Join Now</a>
+                        </div>
                     </div>
-                    <img class="section-cover" src="assets/images/lovely-teenage-girl-with-curly-hair-posing-yellow-tshirt.webp" alt="lovely teenage girl with curly hair posing yellow tshirt">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <main>
+        <!-- Section 2: Our Success -->
+        <section class="success section-space">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2 class="section-header__title section-header__title--dark">Our Success</h2>
+                    <p class="section-header__subtitle">
+                        Ornare id fames interdum porttitor nulla turpis etiam. Diam vitae sollicitudin at nec nam et pharetra gravida. Adipiscing a quis ultrices eu ornare tristique vel nisl orci.
+                    </p>
+                </header>
+
+                <div class="success__grid">
+                    <div class="success__item text-center">
+                        <p class="success__number">15K+</p>
+                        <p class="success__label">Students</p>
+                    </div>
+                    <div class="success__item text-center">
+                        <p class="success__number">75%</p>
+                        <p class="success__label">Total success</p>
+                    </div>
+                    <div class="success__item text-center">
+                        <p class="success__number">35</p>
+                        <p class="success__label">Main questions</p>
+                    </div>
+                    <div class="success__item text-center">
+                        <p class="success__number">26</p>
+                        <p class="success__label">Chief experts</p>
+                    </div>
+                    <div class="success__item text-center">
+                        <p class="success__number">16</p>
+                        <p class="success__label">Years of experience</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: All-In-One Cloud Software -->
+        <section class="software section-space">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2 class="section-header__title">
+                        All-In-One <span class="text-teal">Cloud Software.</span>
+                    </h2>
+                    <p class="section-header__subtitle">
+                        TOTC is one powerful online software suite that combines all the tools needed to run a successful school or office.
+                    </p>
+                </header>
+
+                <div class="software__grid">
+                    <article class="software-card text-center position-relative">
+                        <div class="software-card__icon software-card__icon--indigo flex align-center justify-center position-absolute" aria-hidden="true">
+                            <svg width="34" height="36" viewBox="0 0 34 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 2H8C6.34315 2 5 3.34315 5 5V31C5 32.6569 6.34315 34 8 34H26C27.6569 34 29 32.6569 29 31V10L21 2Z" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M21 2V10H29" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M12 18H22M12 24H19" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="software-card__title">Online Billing, Invoicing, &amp; Contracts</h3>
+                        <p class="software-card__desc">
+                            Simple and secure control of your organization's financial and legal transactions. Send customized invoices and contracts
+                        </p>
+                    </article>
+
+                    <article class="software-card text-center position-relative">
+                        <div class="software-card__icon software-card__icon--teal flex align-center justify-center position-absolute" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4" y="6" width="28" height="26" rx="4" stroke="white" stroke-width="2.5"/>
+                                <path d="M4 14H32" stroke="white" stroke-width="2.5"/>
+                                <path d="M12 3V8M24 3V8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                                <rect x="10" y="19" width="5" height="4" rx="1" fill="white"/>
+                                <rect x="19" y="19" width="5" height="4" rx="1" fill="white"/>
+                            </svg>
+                        </div>
+                        <h3 class="software-card__title">Easy Scheduling &amp; Attendance Tracking</h3>
+                        <p class="software-card__desc">
+                            Schedule and reserve classrooms at one campus or multiple campuses. Keep detailed records of student attendance
+                        </p>
+                    </article>
+
+                    <article class="software-card text-center position-relative">
+                        <div class="software-card__icon software-card__icon--cyan flex align-center justify-center position-absolute" aria-hidden="true">
+                            <svg width="38" height="34" viewBox="0 0 38 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="19" cy="11" r="5" fill="white"/>
+                                <path d="M9 28C10.5 22.8 14.3 20 19 20C23.7 20 27.5 22.8 29 28" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                                <circle cx="8" cy="13" r="3.5" fill="white"/>
+                                <path d="M2 27C3 23.2 5.4 21 8.5 21" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                                <circle cx="30" cy="13" r="3.5" fill="white"/>
+                                <path d="M36 27C35 23.2 32.6 21 29.5 21" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="software-card__title">Customer Tracking</h3>
+                        <p class="software-card__desc">
+                            Automate and track emails to individuals or groups. Skilline's built-in system helps organize your organization
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: What is TOTC? -->
+        <section id="about" class="about section-space">
+            <div class="container">
+                <header class="section-header section-header--wide text-center">
+                    <h2 class="section-header__title">
+                        What is <span class="text-teal">TOTC?</span>
+                    </h2>
+                    <p class="section-header__subtitle">
+                        TOTC is a platform that allows educators to create online classes whereby they can store the course materials online; manage assignments, quizzes and exams; monitor due dates; grade results and provide students with feedback all in one place.
+                    </p>
+                </header>
+
+                <div class="about__grid">
+                    <article class="about-card position-relative">
+                        <img src="assets/photos/instructor-card.jpg" alt="Instructor teaching in front of a whiteboard" class="about-card__image w-100 h-100">
+                        <div class="about-card__overlay flex flex-column align-center justify-center text-center gap-20 position-absolute">
+                            <h3 class="about-card__title">FOR INSTRUCTORS</h3>
+                            <a href="#features" class="btn btn--outline-white">Start a class today</a>
+                        </div>
+                    </article>
+
+                    <article class="about-card position-relative">
+                        <img src="assets/photos/students-card.jpg" alt="Students studying online with a laptop" class="about-card__image w-100 h-100">
+                        <div class="about-card__overlay flex flex-column align-center justify-center text-center gap-20 position-absolute">
+                            <h3 class="about-card__title">FOR STUDENTS</h3>
+                            <a href="#courses" class="btn btn--cyan-solid">Enter access code</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Physical Classroom to TOTC -->
+        <section id="classroom" class="classroom section-space">
+            <div class="container classroom__grid flex align-center justify-between gap-40">
+                <div class="classroom__content position-relative">
+                    <span class="classroom__blob classroom__blob--lg position-absolute" aria-hidden="true"></span>
+                    <h2 class="classroom__title position-relative">
+                        Everything you can do in a physical classroom, <span class="text-teal">you can do with TOTC</span>
+                    </h2>
+                    <div class="classroom__text-wrap position-relative">
+                        <p class="classroom__desc">
+                            TOTC's school management software helps traditional and online schools manage scheduling, attendance, payments and virtual classrooms all in one secure cloud-based system.
+                        </p>
+                        <span class="classroom__blob classroom__blob--sm position-absolute" aria-hidden="true"></span>
+                    </div>
+                    <a href="#features" class="classroom__link">Learn more</a>
+                </div>
+
+                <div class="classroom__media position-relative">
+                    <span class="classroom__accent classroom__accent--cyan position-absolute" aria-hidden="true"></span>
+                    <span class="classroom__accent classroom__accent--mint position-absolute" aria-hidden="true"></span>
+                    <figure class="classroom__frame position-relative">
+                        <img src="assets/photos/classroom-video.jpg" alt="Classroom with students using laptops and teacher at front" class="classroom__image w-100">
+                        <a href="#features" class="classroom__play flex align-center justify-center position-absolute" aria-label="Play classroom introduction video">
+                            <svg width="20" height="24" viewBox="0 0 20 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M18.5 9.40192C20.5 10.5566 20.5 13.4434 18.5 14.5981L5 22.3923C3 23.547 0.5 22.1036 0.5 19.7942L0.5 4.20577C0.5 1.89637 3 0.452997 5 1.6077L18.5 9.40192Z" fill="#23BDEE"/>
+                            </svg>
+                        </a>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Our Features -->
+        <section id="features" class="features section-space">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2 class="section-header__title">
+                        Our <span class="text-teal">Features</span>
+                    </h2>
+                    <p class="section-header__subtitle">
+                        This very extraordinary feature, can make learning activities more efficient
+                    </p>
+                </header>
+
+                <!-- Feature 1: User Interface -->
+                <div class="feature-row flex align-center justify-between gap-40">
+                    <div class="feature-row__visual position-relative">
+                        <span class="decor-circle decor-circle--mint position-absolute" aria-hidden="true"></span>
+                        <span class="decor-circle decor-circle--sky position-absolute" aria-hidden="true"></span>
+                        <span class="decor-circle decor-circle--indigo position-absolute" aria-hidden="true"></span>
+                        <span class="decor-circle decor-circle--coral position-absolute" aria-hidden="true"></span>
+
+                        <div class="ui-window position-relative">
+                            <div class="ui-window__bar flex align-center gap-10">
+                                <span class="ui-window__dot ui-window__dot--red"></span>
+                                <span class="ui-window__dot ui-window__dot--yellow"></span>
+                                <span class="ui-window__dot ui-window__dot--green"></span>
+                            </div>
+
+                            <div class="ui-window__body">
+                                <div class="ui-window__speaker flex flex-column justify-between">
+                                    <div class="ui-tile ui-tile--main position-relative">
+                                        <img src="assets/photos/ui-teacher.jpg" alt="Instructor on live classroom video call" class="ui-tile__img w-100 h-100">
+                                        <span class="ui-tile__badge position-absolute">Instructor</span>
+                                        <span class="ui-tile__name position-absolute">Eveny Howard</span>
+                                    </div>
+                                    <div class="ui-window__controls flex align-center gap-20">
+                                        <span class="ui-pill ui-pill--blue">Present</span>
+                                        <span class="ui-pill ui-pill--pink">Call</span>
+                                    </div>
+                                </div>
+
+                                <div class="ui-window__participants">
+                                    <div class="ui-tile position-relative">
+                                        <img src="assets/photos/ui-student-1.jpg" alt="Tamara Clarke video tile" class="ui-tile__img w-100 h-100">
+                                        <span class="ui-tile__name position-absolute">Tamara Clarke</span>
+                                    </div>
+                                    <div class="ui-tile position-relative">
+                                        <img src="assets/photos/ui-student-2.jpg" alt="Adam Levin video tile" class="ui-tile__img w-100 h-100">
+                                        <span class="ui-tile__name position-absolute">Adam Levin</span>
+                                    </div>
+                                    <div class="ui-tile position-relative">
+                                        <img src="assets/photos/ui-student-3.jpg" alt="Humbert Holland video tile" class="ui-tile__img w-100 h-100">
+                                        <span class="ui-tile__name position-absolute">Humbert Holland</span>
+                                    </div>
+                                    <div class="ui-tile position-relative">
+                                        <img src="assets/photos/ui-student-4.jpg" alt="Patricia Mendoza video tile" class="ui-tile__img w-100 h-100">
+                                        <span class="ui-tile__name position-absolute">Patricia Mendoza</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-row__content">
+                        <h3 class="feature-row__title">
+                            A <span class="text-teal">user interface</span> designed for the classroom
+                        </h3>
+
+                        <ul class="feature-list flex flex-column gap-30">
+                            <li class="feature-list__item flex align-center gap-30">
+                                <span class="feature-list__icon flex align-center justify-center" aria-hidden="true">
+                                    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="2" y="2" width="9" height="9" rx="2" fill="#2F327D"/>
+                                        <rect x="15" y="2" width="9" height="9" rx="2" fill="#2F327D"/>
+                                        <rect x="2" y="15" width="9" height="9" rx="2" fill="#2F327D"/>
+                                        <rect x="15" y="15" width="9" height="9" rx="2" fill="#F48C06"/>
+                                    </svg>
+                                </span>
+                                <p class="feature-list__text">
+                                    Teachers don't get lost in the grid view and have a dedicated Podium space.
+                                </p>
+                            </li>
+                            <li class="feature-list__item flex align-center gap-30">
+                                <span class="feature-list__icon flex align-center justify-center" aria-hidden="true">
+                                    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="3" y="5" width="14" height="14" rx="2" fill="#F48C06"/>
+                                        <rect x="9" y="9" width="14" height="14" rx="2" fill="#2F327D"/>
+                                    </svg>
+                                </span>
+                                <p class="feature-list__text">
+                                    TA's and presenters can be moved to the front of the class.
+                                </p>
+                            </li>
+                            <li class="feature-list__item flex align-center gap-30">
+                                <span class="feature-list__icon flex align-center justify-center" aria-hidden="true">
+                                    <svg width="28" height="24" viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="14" cy="8" r="4" fill="#2F327D"/>
+                                        <path d="M7 20C8.2 16.5 10.8 14.5 14 14.5C17.2 14.5 19.8 16.5 21 20" stroke="#2F327D" stroke-width="2.5" stroke-linecap="round"/>
+                                        <circle cx="5.5" cy="10" r="2.5" fill="#2F327D"/>
+                                        <circle cx="22.5" cy="10" r="2.5" fill="#2F327D"/>
+                                    </svg>
+                                </span>
+                                <p class="feature-list__text">
+                                    Teachers can easily see all students and class data at one time.
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Tools For Teachers And Learners -->
+                <div class="feature-row feature-row--reverse flex align-center justify-between gap-40">
+                    <div class="feature-row__content">
+                        <h3 class="feature-row__title">
+                            <span class="text-teal">Tools</span> For Teachers And Learners
+                        </h3>
+                        <p class="feature-row__desc">
+                            Class has a dynamic set of teaching tools built to be deployed and used during class. Teachers can handout assignments in real-time for students to complete and submit.
+                        </p>
+                    </div>
+
+                    <div class="feature-row__visual tools-visual flex justify-center align-center position-relative">
+                        <span class="tools-visual__circle position-absolute" aria-hidden="true"></span>
+                        <span class="tools-visual__dot tools-visual__dot--teal position-absolute" aria-hidden="true"></span>
+                        <span class="tools-visual__dot tools-visual__dot--orange position-absolute" aria-hidden="true"></span>
+                        <span class="tools-visual__dot tools-visual__dot--purple position-absolute" aria-hidden="true"></span>
+
+                        <div class="tools-visual__card tools-visual__card--left flex align-center justify-center position-absolute" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="3" width="10" height="10" rx="2" fill="#5B72EE"/>
+                                <rect x="15" y="3" width="10" height="10" rx="2" fill="#F48C06"/>
+                                <rect x="3" y="15" width="10" height="10" rx="2" fill="#49BBBD"/>
+                                <rect x="15" y="15" width="10" height="10" rx="2" fill="#F25471"/>
+                            </svg>
+                        </div>
+
+                        <div class="tools-visual__card tools-visual__card--right flex align-center justify-center position-absolute" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="4" width="20" height="18" rx="3" stroke="#5B72EE" stroke-width="2.2"/>
+                                <path d="M8 10H18M8 15H15" stroke="#5B72EE" stroke-width="2.2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <img
+                            src="assets/photos/lovely-teenage-girl-with-curly-hair-posing-yellow-tshirt.webp"
+                            alt="Student holding books and notebooks"
+                            class="tools-visual__img position-relative"
+                        >
+                    </div>
+                </div>
+
+                <!-- Feature 3: Assessments, Quizzes, Tests -->
+                <div class="feature-row flex align-center justify-between gap-40">
+                    <div class="feature-row__visual quiz-visual position-relative flex justify-center">
+                        <span class="quiz-visual__blob position-absolute" aria-hidden="true"></span>
+                        <span class="quiz-visual__dot-orange position-absolute" aria-hidden="true"></span>
+                        <span class="quiz-visual__dot-pink position-absolute" aria-hidden="true"></span>
+                        <span class="quiz-visual__dot-mint position-absolute" aria-hidden="true"></span>
+
+                        <div class="quiz-card position-relative">
+                            <span class="quiz-card__status quiz-card__status--no flex align-center justify-center position-absolute" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 4L14 14M14 4L4 14" stroke="#EE3175" stroke-width="2.5" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+                            <span class="quiz-card__status quiz-card__status--yes flex align-center justify-center position-absolute" aria-hidden="true">
+                                <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M2 7L6.8 11.8L16 2.5" stroke="#2EE59D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+
+                            <span class="quiz-card__tag">Question 1</span>
+                            <p class="quiz-card__question">True or false? This play takes place in Italy</p>
+                            <figure class="quiz-card__figure">
+                                <img src="assets/photos/quiz-italy.jpg" alt="Grand Canal in Venice, Italy" class="quiz-card__image w-100">
+                            </figure>
+
+                            <div class="quiz-toast flex align-center gap-20 position-absolute">
+                                <span class="quiz-toast__icon flex align-center justify-center" aria-hidden="true">
+                                    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M23 3L11 15" stroke="#2ECA7F" stroke-width="2.2" stroke-linecap="round"/>
+                                        <path d="M23 3L15.5 23L11 15L3 10.5L23 3Z" fill="#2ECA7F"/>
+                                    </svg>
+                                </span>
+                                <p class="quiz-toast__text">Your answer was sent successfully</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-row__content">
+                        <h3 class="feature-row__title">
+                            Assessments, <span class="text-teal">Quizzes</span>, Tests
+                        </h3>
+                        <p class="feature-row__desc">
+                            Easily launch live assignments, quizzes, and tests. Student results are automatically entered in the online gradebook.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 4: Class Management Tools for Educators -->
+                <div class="feature-row feature-row--reverse flex align-center justify-between gap-40">
+                    <div class="feature-row__content">
+                        <h3 class="feature-row__title">
+                            <span class="text-teal">Class Management</span> Tools for Educators
+                        </h3>
+                        <p class="feature-row__desc">
+                            Class provides tools to help run and manage the class such as Class Roster, Attendance, and more. With the Gradebook, teachers can review and grade tests and quizzes in real-time.
+                        </p>
+                    </div>
+
+                    <div class="feature-row__visual gradebook-visual position-relative flex justify-center">
+                        <span class="gradebook-visual__bg position-absolute" aria-hidden="true"></span>
+                        <span class="gradebook-visual__dot position-absolute" aria-hidden="true"></span>
+
+                        <div class="gradebook-card position-relative">
+                            <span class="gradebook-card__badge gradebook-card__badge--star flex align-center justify-center position-absolute" aria-hidden="true">
+                                <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 2L16.3 8.8L23.8 9.9L18.4 15.1L19.7 22.6L13 19.1L6.3 22.6L7.6 15.1L2.2 9.9L9.7 8.8L13 2Z" fill="#FFB800"/>
+                                </svg>
+                            </span>
+                            <span class="gradebook-card__badge gradebook-card__badge--book flex align-center justify-center position-absolute" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5 4H17C18.1 4 19 4.9 19 6V20L12 16.5L5 20V4Z" fill="#23BDEE"/>
+                                </svg>
+                            </span>
+
+                            <div class="gradebook-card__header text-center">GradeBook</div>
+                            <div class="gradebook-card__body">
+                                <div class="grade-row grade-row--one flex align-center">
+                                    <div class="grade-row__bar grade-row__bar--sky"></div>
+                                    <img src="assets/photos/ui-student-1.jpg" alt="Student avatar" class="grade-row__avatar">
+                                    <span class="grade-row__score grade-row__score--sky">100</span>
+                                </div>
+                                <div class="grade-row grade-row--two flex align-center">
+                                    <div class="grade-row__bar grade-row__bar--blue"></div>
+                                    <img src="assets/photos/ui-student-2.jpg" alt="Student avatar" class="grade-row__avatar">
+                                    <span class="grade-row__score grade-row__score--blue">98</span>
+                                </div>
+                                <div class="grade-row grade-row--three flex align-center">
+                                    <div class="grade-row__bar grade-row__bar--green"></div>
+                                    <img src="assets/photos/ui-student-3.jpg" alt="Student avatar" class="grade-row__avatar">
+                                    <span class="grade-row__score grade-row__score--green">85</span>
+                                </div>
+                                <div class="grade-row grade-row--four flex align-center">
+                                    <div class="grade-row__bar grade-row__bar--red"></div>
+                                    <img src="assets/photos/ui-student-4.jpg" alt="Student avatar" class="grade-row__avatar">
+                                    <span class="grade-row__score grade-row__score--red">75</span>
+                                </div>
+
+                                <div class="gradebook-card__footer flex justify-end">
+                                    <span class="gradebook-card__export">Export</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 5: One-on-One Discussions -->
+                <div class="feature-row flex align-center justify-between gap-40">
+                    <div class="feature-row__visual discussion-visual position-relative">
+                        <span class="discussion-visual__ring position-absolute" aria-hidden="true"></span>
+                        <span class="discussion-visual__box position-absolute" aria-hidden="true"></span>
+
+                        <div class="discussion-back">
+                            <div class="ui-window__bar flex align-center gap-10">
+                                <span class="ui-window__dot ui-window__dot--red"></span>
+                                <span class="ui-window__dot ui-window__dot--yellow"></span>
+                                <span class="ui-window__dot ui-window__dot--green"></span>
+                            </div>
+                            <div class="discussion-back__grid">
+                                <img src="assets/photos/ui-teacher.jpg" alt="Background call participant" class="discussion-back__img">
+                                <img src="assets/photos/ui-student-2.jpg" alt="Background call participant" class="discussion-back__img">
+                                <img src="assets/photos/ui-student-3.jpg" alt="Background call participant" class="discussion-back__img">
+                            </div>
+                        </div>
+
+                        <div class="discussion-front position-relative">
+                            <span class="discussion-front__icon flex align-center justify-center position-absolute" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="9" cy="8" r="3.5" fill="#4C8DF6"/>
+                                    <path d="M3 19C4 15.8 6.3 14 9 14C11.7 14 14 15.8 15 19" fill="#4C8DF6"/>
+                                    <circle cx="17" cy="9" r="2.8" fill="#7FB1FF"/>
+                                    <path d="M15.5 18.5C16.2 16.5 17.6 15.2 19.5 15.2" stroke="#7FB1FF" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+
+                            <div class="ui-window__bar flex align-center gap-10">
+                                <span class="ui-window__dot ui-window__dot--red"></span>
+                                <span class="ui-window__dot ui-window__dot--yellow"></span>
+                                <span class="ui-window__dot ui-window__dot--green"></span>
+                            </div>
+
+                            <div class="discussion-front__videos">
+                                <img src="assets/photos/ui-teacher.jpg" alt="Instructor in private discussion" class="discussion-front__img">
+                                <img src="assets/photos/ui-student-4.jpg" alt="Patricia Mendoza in private discussion" class="discussion-front__img">
+                            </div>
+
+                            <div class="discussion-front__footer flex align-center justify-between gap-20">
+                                <div>
+                                    <p class="discussion-front__title">Private Discussion</p>
+                                    <p class="discussion-front__note">Your video can't be seen by others</p>
+                                </div>
+                                <span class="discussion-front__end">End Discussion</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="feature-row__content">
+                        <h3 class="feature-row__title">
+                            One-on-One <span class="text-teal">Discussions</span>
+                        </h3>
+                        <p class="feature-row__desc">
+                            Teachers and teacher assistants can talk with students privately without leaving the Zoom environment.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="features__more text-center">
+                    <a href="#courses" class="btn btn--outline-teal">See more features</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Explore Course -->
+        <section id="courses" class="courses section-space position-relative">
+            <div class="container position-relative">
+                <header class="courses__header">
+                    <h2 class="courses__title">Explore Course</h2>
+                    <p class="courses__subtitle">Ut sed eros finibus, placerat orci id, dapibus.</p>
+                </header>
+
+                <!-- Shelf Row 1 -->
+                <div class="course-row">
+                    <div class="course-row__top flex align-center justify-between gap-20">
+                        <h3 class="course-row__heading flex align-center gap-10">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" stroke="#252641" stroke-width="1.8"/>
+                                <path d="M8 10H16M8 14H13" stroke="#252641" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                            Lorem Ipsum
+                        </h3>
+                        <a href="#courses" class="course-row__all flex align-center gap-10">
+                            SEE ALL <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                    <div class="course-shelf flex align-end justify-between position-relative">
+                        <div class="course-shelf__spines flex align-end">
+                            <div class="spine-wrap"><span class="spine spine--orange">Ut Sed Eros</span></div>
+                            <div class="spine-wrap"><span class="spine spine--salmon">Curabitur Egestas</span></div>
+                            <div class="spine-wrap"><span class="spine spine--brown">Quisque Conseq...</span></div>
+                            <div class="spine-wrap"><span class="spine spine--yellow">Cras Convallis</span></div>
+                            <div class="spine-wrap"><span class="spine spine--purple">Vestibulum Fauc...</span></div>
+                            <div class="spine-wrap"><span class="spine spine--blue">Ut Sed Eros</span></div>
+                            <div class="spine-wrap"><span class="spine spine--green">Vestibulum Fauc...</span></div>
+                        </div>
+
+                        <article class="course-featured course-featured--teal flex align-center gap-20">
+                            <figure class="course-featured__thumb position-relative">
+                                <img src="assets/photos/course-1.jpg" alt="Lorem Ipsum course thumbnail" class="w-100 h-100">
+                                <span class="course-featured__badge position-absolute">LOREM IPSUM</span>
+                            </figure>
+                            <div class="course-featured__body">
+                                <h4 class="course-featured__title">Integer id Orc Sed Ante Tincidunt</h4>
+                                <p class="course-featured__desc">
+                                    Cras convallis lacus orci, tristique tincidunt magna fringilla at faucibus vel.
+                                </p>
+                                <div class="course-featured__meta flex align-center justify-between gap-10">
+                                    <span class="course-featured__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                                    <span class="course-featured__price">$ 450</span>
+                                </div>
+                                <a href="#courses" class="btn btn--explore w-100">EXPLORE</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Shelf Row 2 -->
+                <div class="course-row">
+                    <div class="course-row__top flex align-center justify-between gap-20">
+                        <h3 class="course-row__heading flex align-center gap-10">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" stroke="#252641" stroke-width="1.8"/>
+                                <path d="M3 12H21M12 3C14.5 6 14.5 18 12 21M12 3C9.5 6 9.5 18 12 21" stroke="#252641" stroke-width="1.6"/>
+                            </svg>
+                            Quisque a Consequat
+                        </h3>
+                        <a href="#courses" class="course-row__all flex align-center gap-10">
+                            SEE ALL <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                    <div class="course-shelf flex align-end justify-between position-relative">
+                        <div class="course-shelf__spines flex align-end">
+                            <div class="spine-wrap"><span class="spine spine--orange">Ut Sed Eros</span></div>
+                            <div class="spine-wrap"><span class="spine spine--salmon">Curabitur Egestas</span></div>
+                            <div class="spine-wrap"><span class="spine spine--brown">Quisque Conseq...</span></div>
+                            <div class="spine-wrap"><span class="spine spine--yellow">Cras Convallis</span></div>
+                        </div>
+
+                        <article class="course-featured course-featured--coral flex align-center gap-20">
+                            <figure class="course-featured__thumb position-relative">
+                                <img src="assets/photos/course-2.jpg" alt="Quisque a Consequat course thumbnail" class="w-100 h-100">
+                                <span class="course-featured__badge course-featured__badge--dark position-absolute">LOREM IPSUM</span>
+                            </figure>
+                            <div class="course-featured__body">
+                                <h4 class="course-featured__title">Integer id Orc Sed Ante Tincidunt</h4>
+                                <p class="course-featured__desc">
+                                    Cras convallis lacus orci, tristique tincidunt magna fringilla at faucibus vel.
+                                </p>
+                                <div class="course-featured__meta flex align-center justify-between gap-10">
+                                    <span class="course-featured__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                                    <span class="course-featured__price">$ 450</span>
+                                </div>
+                                <a href="#courses" class="btn btn--explore w-100">EXPLORE</a>
+                            </div>
+                        </article>
+
+                        <div class="course-shelf__spines flex align-end">
+                            <div class="spine-wrap"><span class="spine spine--purple">Vestibulum Fauc...</span></div>
+                            <div class="spine-wrap"><span class="spine spine--blue">Ut Sed Eros</span></div>
+                            <div class="spine-wrap"><span class="spine spine--green">Vestibulum Fauc...</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shelf Row 3 -->
+                <div class="course-row">
+                    <div class="course-row__top flex align-center justify-between gap-20">
+                        <h3 class="course-row__heading flex align-center gap-10">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <circle cx="12" cy="9" r="5" stroke="#252641" stroke-width="1.8"/>
+                                <path d="M9 13.5L7.5 21L12 18.5L16.5 21L15 13.5" stroke="#252641" stroke-width="1.8" stroke-linejoin="round"/>
+                            </svg>
+                            Aenean Facilisis
+                        </h3>
+                        <a href="#courses" class="course-row__all flex align-center gap-10">
+                            SEE ALL <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                    <div class="course-shelf flex align-end justify-between position-relative">
+                        <div class="course-shelf__spines flex align-end">
+                            <div class="spine-wrap"><span class="spine spine--orange">Ut Sed Eros</span></div>
+                        </div>
+
+                        <article class="course-featured course-featured--teal flex align-center gap-20">
+                            <figure class="course-featured__thumb position-relative">
+                                <img src="assets/photos/course-3.jpg" alt="Aenean Facilisis course thumbnail" class="w-100 h-100">
+                                <span class="course-featured__badge position-absolute">LOREM IPSUM</span>
+                            </figure>
+                            <div class="course-featured__body">
+                                <h4 class="course-featured__title">Integer id Orc Sed Ante Tincidunt</h4>
+                                <p class="course-featured__desc">
+                                    Cras convallis lacus orci, tristique tincidunt magna fringilla at faucibus vel.
+                                </p>
+                                <div class="course-featured__meta flex align-center justify-between gap-10">
+                                    <span class="course-featured__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                                    <span class="course-featured__price">$ 450</span>
+                                </div>
+                                <a href="#courses" class="btn btn--explore w-100">EXPLORE</a>
+                            </div>
+                        </article>
+
+                        <div class="course-shelf__spines flex align-end">
+                            <div class="spine-wrap"><span class="spine spine--salmon">Curabitur Egestas</span></div>
+                            <div class="spine-wrap"><span class="spine spine--brown">Quisque Conseq...</span></div>
+                            <div class="spine-wrap"><span class="spine spine--yellow">Cras Convallis</span></div>
+                            <div class="spine-wrap"><span class="spine spine--purple">Vestibulum Fauc...</span></div>
+                            <div class="spine-wrap"><span class="spine spine--blue">Ut Sed Eros</span></div>
+                            <div class="spine-wrap"><span class="spine spine--green">Vestibulum Fauc...</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Testimonials (What They Say?) -->
+        <section class="testimonial section-space">
+            <div class="container testimonial__grid flex align-center justify-between gap-40">
+                <div class="testimonial__content">
+                    <p class="testimonial__eyebrow flex align-center gap-20">
+                        <span class="testimonial__line" aria-hidden="true"></span>
+                        TESTIMONIAL
+                    </p>
+                    <h2 class="testimonial__title">What They Say?</h2>
+                    <div class="testimonial__paragraphs flex flex-column gap-20">
+                        <p>TOTC has got more than 100k positive ratings from our users around the world.</p>
+                        <p>Some of the students and teachers were greatly helped by the Skilline.</p>
+                        <p>Are you too? Please give your assessment</p>
+                    </div>
+
+                    <a href="#footer" class="testimonial__btn flex align-center justify-between">
+                        <span>Write your assessment</span>
+                        <span class="testimonial__btn-circle flex align-center justify-center" aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <div class="testimonial__media position-relative">
+                    <figure class="testimonial__photo-wrap position-relative">
+                        <img src="assets/photos/testimonial-student.jpg" alt="Smiling student with stack of books" class="testimonial__photo w-100">
+                        <span class="testimonial__next flex align-center justify-center position-absolute" aria-hidden="true">›</span>
+                    </figure>
+
+                    <blockquote class="testimonial-card position-absolute">
+                        <p class="testimonial-card__quote">
+                            "Thank you so much for your help. It's exactly what I've been looking for. You won't regret it. It really saves me time and effort. TOTC is exactly what our business has been lacking."
+                        </p>
+                        <footer class="testimonial-card__footer flex align-center justify-between gap-20">
+                            <cite class="testimonial-card__author">Gloria Rose</cite>
+                            <div class="testimonial-card__rating text-end">
+                                <span class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                                <p class="testimonial-card__reviews">12 reviews at Yelp</p>
+                            </div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Lastest News and Resources -->
+        <section id="news" class="news section-space">
+            <div class="container">
+                <header class="section-header text-center">
+                    <h2 class="section-header__title section-header__title--dark">Lastest News and Resources</h2>
+                    <p class="section-header__subtitle">
+                        See the developments that have occurred to TOTC in the world
+                    </p>
+                </header>
+
+                <div class="news__grid">
+                    <article class="news-featured">
+                        <figure class="news-featured__figure">
+                            <img src="assets/photos/news-featured.jpg" alt="Laptop and notebook on wooden desk" class="news-featured__img w-100">
+                        </figure>
+                        <span class="news-badge">NEWS</span>
+                        <h3 class="news-featured__title">
+                            Class adds $30 million to its balance sheet for a Zoom-friendly edtech solution
+                        </h3>
+                        <p class="news-featured__desc">
+                            Class, launched less than a year ago by Blackboard co-founder Michael Chasen, integrates exclusively...
+                        </p>
+                        <a href="#news" class="news-featured__link">Read more</a>
+                    </article>
+
+                    <div class="news__list flex flex-column gap-40">
+                        <article class="news-item flex align-center gap-30">
+                            <figure class="news-item__figure position-relative">
+                                <img src="assets/photos/news-thumb-1.jpg" alt="Student studying in classroom" class="news-item__img w-100 h-100">
+                                <span class="news-badge news-badge--sm position-absolute">PRESS RELEASE</span>
+                            </figure>
+                            <div class="news-item__body">
+                                <h3 class="news-item__title">
+                                    Class Technologies Inc. Closes $30 Million Series A Financing to Meet High Demand
+                                </h3>
+                                <p class="news-item__desc">
+                                    Class Technologies Inc., the company that created Class,...
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="news-item flex align-center gap-30">
+                            <figure class="news-item__figure position-relative">
+                                <img src="assets/photos/news-thumb-2.jpg" alt="Working on laptop on desk" class="news-item__img w-100 h-100">
+                                <span class="news-badge news-badge--sm position-absolute">NEWS</span>
+                            </figure>
+                            <div class="news-item__body">
+                                <h3 class="news-item__title">
+                                    Zoom's earliest investors are betting millions on a better Zoom for schools
+                                </h3>
+                                <p class="news-item__desc">
+                                    Zoom was never created to be a consumer product. Nonetheless, the...
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="news-item flex align-center gap-30">
+                            <figure class="news-item__figure position-relative">
+                                <img src="assets/photos/news-thumb-3.jpg" alt="Cat sitting beside open laptop" class="news-item__img w-100 h-100">
+                                <span class="news-badge news-badge--sm position-absolute">NEWS</span>
+                            </figure>
+                            <div class="news-item__body">
+                                <h3 class="news-item__title">
+                                    Former Blackboard CEO Raises $16M to Bring LMS Features to Zoom Classrooms
+                                </h3>
+                                <p class="news-item__desc">
+                                    This year, investors have reaped big financial returns from betting on Zoom...
+                                </p>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Section 10: Footer -->
+    <footer id="footer" class="footer text-center">
+        <div class="container flex flex-column align-center">
+            <div class="footer__brand flex align-center justify-center gap-30">
+                <a href="#" class="footer__logo flex align-center" aria-label="TOTC Home">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="114" height="83" viewBox="0 0 114 83" fill="none" aria-hidden="true">
+                        <mask id="stroke0_footer" fill="white">
+                            <path d="M37.2574 4.24264C39.6005 1.8995 43.3995 1.8995 45.7426 4.24264L78.7574 37.2574C81.1005 39.6005 81.1005 43.3995 78.7574 45.7426L45.7426 78.7574C43.3995 81.1005 39.6005 81.1005 37.2574 78.7574L4.24264 45.7426C1.8995 43.3995 1.8995 39.6005 4.24264 37.2574L37.2574 4.24264Z" />
+                        </mask>
+                        <path d="M4.24264 45.7426L37.2574 78.7574C39.6005 81.1005 43.3995 81.1005 45.7426 78.7574L78.7574 45.7426C81.1005 39.6005 81.1005 39.6005 78.7574 37.2574L45.7426 4.24264C43.3995 1.8995 39.6005 1.8995 37.2574 4.24264L4.24264 37.2574C1.8995 39.6005 1.8995 43.3995 4.24264 45.7426Z" stroke-width="4" stroke="#26C1F2" mask="url(#stroke0_footer)" />
+                        <path d="M40.144 29.536V33.92H34.192V52H28.72V33.92H22.768V29.536H40.144ZM54.7943 52.224C52.6823 52.224 50.7409 51.7333 48.9703 50.752C47.2209 49.7707 45.8236 48.4053 44.7783 46.656C43.7543 44.8853 43.2423 42.9013 43.2423 40.704C43.2423 38.5067 43.7543 36.5333 44.7783 34.784C45.8236 33.0347 47.2209 31.6693 48.9703 30.688C50.7409 29.7067 52.6823 29.216 54.7943 29.216C56.9062 29.216 58.8369 29.7067 60.5863 30.688C62.3569 31.6693 63.7436 33.0347 64.7463 34.784C65.7703 36.5333 66.2822 38.5067 66.2822 40.704C66.2822 42.9013 65.7703 44.8853 64.7463 46.656C63.7223 48.4053 62.3356 49.7707 60.5863 50.752C58.8369 51.7333 56.9062 52.224 54.7943 52.224ZM54.7943 47.232C56.5863 47.232 58.0156 46.6347 59.0823 45.44C60.1702 44.2453 60.7143 42.6667 60.7143 40.704C60.7143 38.72 60.1702 37.1413 59.0823 35.968C58.0156 34.7733 56.5863 34.176 54.7943 34.176C52.9809 34.176 51.5303 34.7627 50.4423 35.936C49.3756 37.1093 48.8423 38.6987 48.8423 40.704C48.8423 42.688 49.3756 44.2773 50.4423 45.472C51.5303 46.6453 52.9809 47.232 54.7943 47.232ZM86.7665 29.536V33.92H80.8145V52H75.3425V33.92H69.3905V29.536H86.7665ZM89.8647 40.736C89.8647 38.5173 90.3447 36.544 91.3047 34.816C92.2647 33.0667 93.5981 31.712 95.3047 30.752C97.0327 29.7707 98.9847 29.28 101.161 29.28C103.827 29.28 106.11 29.984 108.009 31.392C109.907 32.8 111.177 34.72 111.817 37.152H105.801C105.353 36.2133 104.713 35.4987 103.881 35.008C103.07 34.5173 102.142 34.272 101.097 34.272C99.4114 34.272 98.0461 34.8587 97.0007 36.032C95.9554 37.2053 95.4327 38.7733 95.4327 40.736C95.4327 42.6987 95.9554 44.2667 97.0007 45.44C98.0461 46.6133 99.4114 47.2 101.097 47.2C102.142 47.2 103.07 46.9547 103.881 46.464C104.713 45.9733 105.353 45.2587 105.801 44.32H111.817C111.177 46.752 109.907 48.672 108.009 50.08C106.11 51.4667 103.827 52.16 101.161 52.16C98.9847 52.16 97.0327 51.68 95.3047 50.72C93.5981 49.7387 92.2647 48.384 91.3047 46.656C90.3447 44.928 89.8647 42.9547 89.8647 40.736Z" fill="white" />
+                    </svg>
+                </a>
+                <span class="footer__divider" aria-hidden="true"></span>
+                <p class="footer__tagline">Virtual Class for Zoom</p>
+            </div>
 
+            <div class="footer__newsletter">
+                <p class="footer__newsletter-title">Subscribe to get our Newsletter</p>
+                <form class="footer__form flex align-center justify-center gap-20" action="#footer">
+                    <label for="newsletter-email" class="sr-only">Your Email</label>
+                    <input
+                        id="newsletter-email"
+                        type="email"
+                        class="footer__input"
+                        placeholder="Your Email"
+                        required
+                    >
+                    <button type="submit" class="btn btn--subscribe">Subscribe</button>
+                </form>
+            </div>
+
+            <nav class="footer__links flex align-center justify-center flex-wrap gap-20" aria-label="Footer Legal Navigation">
+                <a href="#about" class="footer__link">Careers</a>
+                <span class="footer__sep" aria-hidden="true">|</span>
+                <a href="#about" class="footer__link">Privacy Policy</a>
+                <span class="footer__sep" aria-hidden="true">|</span>
+                <a href="#about" class="footer__link">Terms &amp; Conditions</a>
+            </nav>
+
+            <p class="footer__copyright">© 2021 Class Technologies Inc.</p>
+        </div>
+    </footer>
 </body>
-
 </html>
