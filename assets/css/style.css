@@ -245,7 +245,6 @@ section.hero{
                 color: #595959;
             }
             p {
-                white-space: nowrap;  
                 color: #545567;
                 font-size: 20px;
             }
@@ -268,7 +267,7 @@ section.hero{
             }
             &:nth-child(4) {
                 height: 110px;
-                width: 370px;
+                /* width: 370px; */
                 justify-self: end;
 
             }
