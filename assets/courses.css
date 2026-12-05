@@ -1,0 +1,568 @@
+/* ==========================================================================
+   TOTC Courses Page Styles (Scoped under .courses-page)
+   Reuses design tokens from assets/style.css without touching global styles.
+   ========================================================================== */
+
+.courses-page {
+    background-color: var(--color-white);
+    color: var(--color-text);
+}
+
+.courses-page .container {
+    width: 100%;
+    max-width: calc(var(--container-width) + var(--container-padding) * 2);
+    margin-inline: auto;
+    padding-inline: clamp(14px, 4.2vw, 60px);
+}
+
+/* ==========================================================================
+   1. Courses Header
+   ========================================================================== */
+.courses-page .courses-header {
+    background-color: var(--color-white);
+    padding-block: clamp(10px, 1.45vw, 28px);
+}
+
+.courses-page .courses-header__inner {
+    gap: clamp(8px, 2vw, 32px);
+}
+
+.courses-page .courses-header__logo {
+    flex-shrink: 0;
+}
+
+.courses-page .courses-header__logo svg {
+    width: clamp(32px, 5.9vw, 114px);
+    height: auto;
+    display: block;
+}
+
+.courses-page .courses-header__right {
+    gap: clamp(10px, 3.6vw, 72px);
+    min-width: 0;
+}
+
+.courses-page .courses-header__nav {
+    gap: clamp(8px, 3.4vw, 68px);
+}
+
+.courses-page .courses-header__link {
+    font-size: clamp(7.5px, 1.15vw, 22px);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+    transition: color var(--transition-base);
+}
+
+.courses-page .courses-header__link:hover,
+.courses-page .courses-header__link--active {
+    color: var(--color-dark);
+    font-weight: 500;
+}
+
+.courses-page .courses-header__profile {
+    gap: clamp(4px, 0.78vw, 15px);
+    flex-shrink: 0;
+}
+
+.courses-page .courses-header__avatar {
+    width: clamp(16px, 3.2vw, 63px);
+    height: clamp(16px, 3.2vw, 63px);
+    border-radius: var(--radius-circle);
+    object-fit: cover;
+    background-color: #D9D9D9;
+    flex-shrink: 0;
+}
+
+.courses-page .courses-header__username {
+    font-size: clamp(7.5px, 0.94vw, 18px);
+    font-weight: 500;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.courses-page .courses-header__chevron {
+    width: clamp(6px, 0.625vw, 12px);
+    height: auto;
+    color: #000000;
+    flex-shrink: 0;
+}
+
+/* ==========================================================================
+   2. Shared Band & Section Head Helpers
+   ========================================================================== */
+.courses-page .courses-band {
+    padding-block: clamp(34px, 4.4vw, 84px);
+}
+
+.courses-page .courses-band--soft {
+    background-color: var(--color-bg-soft);
+}
+
+.courses-page .courses-band--tight-top {
+    padding-top: 0;
+}
+
+.courses-page .courses-section-head {
+    margin-bottom: clamp(20px, 2.5vw, 48px);
+    gap: 12px;
+}
+
+.courses-page .courses-section-title {
+    font-size: clamp(1.0625rem, 1.56vw, 1.875rem);
+    font-weight: 500;
+    line-height: 1.35;
+    color: #000000;
+}
+
+.courses-page .courses-section-title--lg {
+    font-size: clamp(1.1875rem, 1.88vw, 2.25rem);
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.courses-page .courses-see-all {
+    font-size: clamp(0.8125rem, 1.05vw, 1.25rem);
+    font-weight: 700;
+    color: var(--color-primary);
+    white-space: nowrap;
+    transition: opacity var(--transition-base);
+}
+
+.courses-page .courses-see-all:hover {
+    opacity: 0.8;
+}
+
+.courses-page .courses-pager {
+    margin-top: clamp(20px, 2.5vw, 48px);
+    gap: clamp(10px, 1.04vw, 20px);
+}
+
+.courses-page .courses-pager__btn {
+    width: clamp(34px, 2.6vw, 50px);
+    height: clamp(34px, 2.6vw, 50px);
+    border-radius: 4px;
+    color: var(--color-white);
+    transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.courses-page .courses-pager__btn--muted {
+    background-color: rgba(73, 187, 189, 0.5);
+}
+
+.courses-page .courses-pager__btn--active {
+    background-color: var(--color-primary);
+}
+
+.courses-page .courses-pager__btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.courses-page .courses-pager__btn svg {
+    width: clamp(7px, 0.52vw, 10px);
+    height: auto;
+}
+
+/* ==========================================================================
+   3. Welcome Back Lessons Section
+   ========================================================================== */
+.courses-page .lessons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 2.6vw, 50px);
+}
+
+.courses-page .lesson-card {
+    background-color: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: clamp(14px, 1.15vw, 22px);
+    box-shadow: var(--shadow-card);
+}
+
+.courses-page .lesson-card__img {
+    width: 100%;
+    aspect-ratio: 472 / 257;
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+    background-color: #D9D9D9;
+}
+
+.courses-page .lesson-card__img--top {
+    object-position: center 20%;
+}
+
+.courses-page .lesson-card__title {
+    margin-top: clamp(10px, 0.9vw, 16px);
+    font-size: clamp(0.9375rem, 0.95vw, 1.125rem);
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--color-dark);
+}
+
+.courses-page .lesson-card__author {
+    margin-top: clamp(10px, 0.8vw, 14px);
+    gap: clamp(8px, 0.8vw, 14px);
+}
+
+.courses-page .lesson-card__avatar {
+    width: clamp(28px, 2.2vw, 42px);
+    height: clamp(28px, 2.2vw, 42px);
+    border-radius: var(--radius-circle);
+    object-fit: cover;
+    background-color: #D9D9D9;
+    flex-shrink: 0;
+}
+
+.courses-page .lesson-card__name {
+    font-size: clamp(0.875rem, 0.95vw, 1.125rem);
+    font-weight: 500;
+    color: #000000;
+}
+
+.courses-page .lesson-card__progress-track {
+    margin-top: clamp(14px, 1.3vw, 24px);
+    width: 100%;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #D9D9D9;
+    overflow: hidden;
+}
+
+.courses-page .lesson-card__progress-fill {
+    display: block;
+    width: 72%;
+    height: 100%;
+    border-radius: 2px;
+    background-color: var(--color-primary);
+}
+
+.courses-page .lesson-card__meta {
+    margin-top: clamp(8px, 0.7vw, 12px);
+    font-size: clamp(0.75rem, 0.75vw, 0.875rem);
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================================================
+   4. Top Categories Grid (4x2)
+   ========================================================================== */
+.courses-page .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(16px, 2.9vw, 54px) clamp(16px, 3.6vw, 68px);
+}
+
+.courses-page .category-card {
+    background-color: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: clamp(20px, 2vw, 34px) clamp(16px, 1.5vw, 28px);
+    box-shadow: var(--shadow-card);
+    transition: transform var(--transition-base);
+}
+
+.courses-page .category-card:hover {
+    transform: translateY(-3px);
+}
+
+.courses-page .category-card__icon {
+    width: clamp(54px, 4.7vw, 90px);
+    height: clamp(54px, 4.7vw, 90px);
+    margin-inline: auto;
+    border-radius: 6px;
+}
+
+.courses-page .category-card__icon svg {
+    width: clamp(22px, 1.6vw, 30px);
+    height: clamp(22px, 1.6vw, 30px);
+}
+
+.courses-page .category-card__icon--teal {
+    background-color: rgba(73, 187, 189, 0.3);
+    color: var(--color-primary);
+}
+
+.courses-page .category-card__icon--indigo {
+    background-color: rgba(91, 114, 238, 0.3);
+    color: var(--color-accent-indigo);
+}
+
+.courses-page .category-card__icon--sky {
+    background-color: rgba(157, 204, 255, 0.3);
+    color: #5C9DFF;
+}
+
+.courses-page .category-card__icon--mint {
+    background-color: rgba(0, 203, 184, 0.3);
+    color: var(--color-primary-bright);
+}
+
+.courses-page .category-card__icon--amber {
+    background-color: rgba(244, 140, 6, 0.3);
+    color: var(--color-accent-orange);
+}
+
+.courses-page .category-card__icon--coral {
+    background-color: rgba(238, 100, 91, 0.3);
+    color: #EE645B;
+}
+
+.courses-page .category-card__icon--slate {
+    background-color: rgba(37, 38, 65, 0.3);
+    color: var(--color-dark);
+}
+
+.courses-page .category-card__title {
+    margin-top: clamp(14px, 1.15vw, 22px);
+    font-size: clamp(1rem, 1.45vw, 1.75rem);
+    font-weight: 600;
+    line-height: 1.35;
+    color: #000000;
+}
+
+.courses-page .category-card__desc {
+    margin-top: clamp(10px, 0.95vw, 18px);
+    font-size: clamp(0.75rem, 0.94vw, 1.125rem);
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+    color: var(--color-text);
+}
+
+/* ==========================================================================
+   5. Course Cards Grid (4 Columns)
+   ========================================================================== */
+.courses-page .courses-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(14px, 2.2vw, 42px);
+}
+
+.courses-page .course-card {
+    background-color: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: clamp(14px, 1.04vw, 20px);
+    box-shadow: var(--shadow-card);
+    min-width: 0;
+}
+
+.courses-page .course-card__img {
+    width: 100%;
+    aspect-ratio: 334 / 238;
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+    background-color: #D9D9D9;
+}
+
+.courses-page .course-card__img--top {
+    object-position: center 20%;
+}
+
+.courses-page .course-card__meta {
+    margin-top: clamp(12px, 1.04vw, 20px);
+    gap: 8px;
+}
+
+.courses-page .course-card__tag,
+.courses-page .course-card__duration {
+    gap: 6px;
+    font-size: clamp(0.75rem, 0.78vw, 0.875rem);
+    font-weight: 500;
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.courses-page .course-card__icon {
+    width: 18px;
+    height: 18px;
+    color: #A0A3B5;
+    flex-shrink: 0;
+}
+
+.courses-page .course-card__title {
+    margin-top: clamp(12px, 1.04vw, 20px);
+    font-size: clamp(0.9375rem, 1.25vw, 1.5rem);
+    font-weight: 500;
+    line-height: 1.42;
+    color: var(--color-dark);
+}
+
+.courses-page .course-card__desc {
+    margin-top: clamp(8px, 0.9vw, 16px);
+    font-size: clamp(0.8125rem, 0.94vw, 1.125rem);
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0.02em;
+    color: var(--color-text);
+}
+
+.courses-page .course-card__footer {
+    margin-top: auto;
+    padding-top: clamp(14px, 1.2vw, 22px);
+    gap: 8px;
+}
+
+.courses-page .course-card__author {
+    gap: 10px;
+    min-width: 0;
+}
+
+.courses-page .course-card__avatar {
+    width: clamp(28px, 2.2vw, 42px);
+    height: clamp(28px, 2.2vw, 42px);
+    border-radius: var(--radius-circle);
+    object-fit: cover;
+    background-color: #D9D9D9;
+    flex-shrink: 0;
+}
+
+.courses-page .course-card__name {
+    font-size: clamp(0.875rem, 0.95vw, 1.125rem);
+    font-weight: 500;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.courses-page .course-card__price {
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.courses-page .course-card__old-price {
+    font-style: italic;
+    font-weight: 300;
+    font-size: clamp(0.8125rem, 0.94vw, 1.125rem);
+    color: rgba(0, 0, 0, 0.5);
+    text-decoration: line-through;
+}
+
+.courses-page .course-card__new-price {
+    font-weight: 700;
+    font-size: clamp(1rem, 1.25vw, 1.5rem);
+    color: var(--color-primary);
+}
+
+/* ==========================================================================
+   6. Dark Coaching CTA Banner
+   ========================================================================== */
+.courses-page .courses-coaching-wrap {
+    padding-bottom: clamp(34px, 4.4vw, 84px);
+}
+
+.courses-page .courses-coaching {
+    background-color: var(--color-dark);
+    border-radius: clamp(18px, 2vw, 37px);
+    padding: clamp(28px, 4.4vw, 74px) clamp(18px, 5vw, 80px);
+}
+
+.courses-page .courses-coaching__title {
+    font-size: clamp(1.25rem, 1.9vw, 2.25rem);
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--color-white);
+}
+
+.courses-page .courses-coaching__desc {
+    max-width: 1040px;
+    margin: clamp(12px, 1.6vw, 28px) auto 0;
+    font-size: clamp(0.875rem, 1.25vw, 1.5rem);
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0.02em;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.courses-page .courses-coaching__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: clamp(20px, 2.4vw, 44px);
+    padding: clamp(12px, 1.05vw, 20px) clamp(24px, 2.2vw, 42px);
+    border-radius: 12px;
+    background-color: var(--color-primary);
+    font-size: clamp(0.875rem, 0.95vw, 1.0625rem);
+    font-weight: 700;
+    color: var(--color-white);
+    transition: background-color var(--transition-base), transform var(--transition-base);
+}
+
+.courses-page .courses-coaching__btn:hover {
+    background-color: #3ca7a9;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   7. Responsive Breakpoints (1024px down to 320px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .courses-page .courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .courses-page .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .courses-page .lessons-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 580px) {
+    .courses-page .lessons-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-page .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-page .footer .footer__form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .courses-page .footer .footer__input,
+    .courses-page .footer .btn--subscribe {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 380px) {
+    .courses-page .categories-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 360px) {
+    .courses-page .courses-header__logo svg {
+        width: 30px;
+    }
+
+    .courses-page .courses-header__right {
+        gap: 7px;
+    }
+
+    .courses-page .courses-header__nav {
+        gap: 6px;
+    }
+
+    .courses-page .courses-header__link {
+        font-size: 7.5px;
+    }
+
+    .courses-page .courses-header__avatar {
+        width: 15px;
+        height: 15px;
+    }
+
+    .courses-page .courses-header__username {
+        font-size: 7.5px;
+    }
+}
