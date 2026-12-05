@@ -5,25 +5,25 @@ This document gives the next AI complete context on the project state, changes a
 ---
 
 ## 1. Repository & Tech Stack
-- **Root Path:** `C:\Users\User\Documents\GitHub\e-learning-courses`
-- **Stack:** Plain static HTML5 and CSS3 only (no frameworks, CSS preprocessors, bundlers, or external runtime dependencies).
-- **Fonts:** Google Fonts (`Poppins` primary, `Nunito Sans` secondary) loaded in `<head>` in both `index.html` and `blog.html`.
+- **Stack:** Plain static HTML5 and CSS3 only (no frameworks, CSS preprocessors, bundlers, JavaScript, or external runtime dependencies).
+- **Fonts:** Google Fonts (`Poppins` primary, `Nunito Sans` secondary) loaded in `<head>` in `index.html`, `blog.html`, `login.html`, and `register.html`.
 
 ---
 
 ## 2. Files Modified and Created
 
 ### Existing Files
-- **`index.html`** (953 lines) — **Modified on line 39 only:**
-  - Changed the Blog header nav link from `<a href="#news" class="header__link">Blog</a>` to `<a href="blog.html" class="header__link">Blog</a>`.
-  - All other markup, sections, scripts/assets, and footer remain identical.
-- **`assets/style.css`** (2,643 lines) — **Unchanged (0 diff lines).**
-  - Holds all global `:root` tokens, base reset, utility classes, homepage layout, and `.footer` styling.
+- **`index.html`** (1,415 lines) — Homepage with header navigation linked to standalone pages:
+  - Line 39: `<a href="blog.html" class="header__link">Blog</a>`
+  - Line 44: `<a href="login.html" class="btn btn--light">Login</a>`
+  - Line 45: `<a href="register.html" class="btn btn--glass">Sign Up</a>`
+  - All other markup, course shelf accordion cards, sections, and footer remain intact.
+- **`assets/style.css`** (2,775 lines) — Holds all global `:root` tokens, base reset, utility classes, homepage layout, course shelf styles, and `.footer` styling. **Keep untouched for subpages** (scope page-specific styles in dedicated stylesheets).
 
-### Newly Created Files
-- **`blog.html`** — Standalone Blog page loading `assets/style.css` first and `assets/blog.css` second, wrapped in `<body class="blog-page">`.
-- **`assets/blog.css`** — Stylesheet scoped entirely under `.blog-page` so no global selectors or `:root` variables are modified.
-- **6 new free-license photos in `assets/photos/`** (all under Unsplash License, zero `plus.unsplash.com` / paid stock):
+### Blog Page Files
+- **`blog.html`** (453 lines) — Standalone Blog page loading `assets/style.css` first and `assets/blog.css` second, wrapped in `<body class="blog-page">`.
+- **`assets/blog.css`** (695 lines) — Stylesheet scoped entirely under `.blog-page` so no global selectors or `:root` variables are modified.
+- **6 free-license photos in `assets/photos/`** (all under Unsplash License, zero `plus.unsplash.com` / paid stock):
   - `assets/photos/blog-ux-ui.jpg` (`900x600`, `https://images.unsplash.com/photo-1759984782172-84281984ce4d`)
   - `assets/photos/blog-react.jpg` (`900x599`, `https://images.unsplash.com/photo-1498050108023-c5249f4df085` — Christopher Gower)
   - `assets/photos/blog-php.jpg` (`900x600`, `https://images.unsplash.com/photo-1555066931-4365d14bab8c` — Fotis Fotopoulos)
@@ -36,6 +36,14 @@ This document gives the next AI complete context on the project state, changes a
 - `news-featured.jpg` (`600x387`) — Featured Hero desk/coffee photo, Related Blog Card 2 thumbnail, Marketing Articles Card 3 thumbnail.
 - `instructor-card.jpg` (`600x390`) — Related Blog Card 1 thumbnail (instructor at whiteboard).
 - `news-thumb-3.jpg` (`600x437`) — Marketing Articles Card 4 thumbnail (cat beside laptop).
+
+### Login & Register Page Files
+- **`login.html`** (98 lines) — Standalone Login page loading `assets/style.css` and `assets/auth.css`, wrapped in `<body class="auth-page">`.
+- **`register.html`** (103 lines) — Standalone Register page loading `assets/style.css` and `assets/auth.css`, wrapped in `<body class="auth-page">`.
+- **`assets/auth.css`** (487 lines) — Stylesheet scoped entirely under `.auth-page`, reusing `:root` tokens (`--color-primary`, `--color-heading`, `--color-bg-soft`, `--color-text-muted`, `--color-white`, `--transition-base`).
+- **2 free-license classroom photos in `assets/photos/`**:
+  - `assets/photos/auth-login.jpg` (`1200x1800`, Pexels free license — Photo by Pavel Danilyuk: `https://www.pexels.com/photo/a-student-seated-at-a-desk-smiling-and-raising-her-hand-in-an-indoor-classroom-setting-8500274/`)
+  - `assets/photos/auth-register.jpg` (`1080x1439`, Unsplash License — Photo by Yegor Makarenko: `https://unsplash.com/photos/child-raising-hand-at-table-J91OeZ3BlEw`)
 
 ---
 
@@ -58,17 +66,23 @@ This document gives the next AI complete context on the project state, changes a
 - `--transition-base`: `0.25s ease`
 
 ### Strict Constraints
-1. **Do not modify `assets/style.css`** or add unscoped global rules in `assets/blog.css`. Every rule in `assets/blog.css` must remain prefixed with `.blog-page`.
-2. **Do not alter `index.html`** apart from keeping the `blog.html` Blog nav link on line 39.
-3. **Preserve the screenshot blueprint** for `blog.html`:
+1. **Do not modify `assets/style.css`** for subpages or add unscoped global rules in `assets/blog.css` / `assets/auth.css`. Every rule in `assets/blog.css` must remain prefixed with `.blog-page`, and every rule in `assets/auth.css` must remain prefixed with `.auth-page`.
+2. **Do not alter `index.html`** apart from preserving its page links (`blog.html` on line 39, `login.html` on line 44, `register.html` on line 45) unless adding links for newly created pages.
+3. **Zero JavaScript by default:** Keep pages pure HTML5 + CSS3 unless interactivity is explicitly requested.
+4. **Preserve the screenshot blueprint** for `blog.html`:
    - **`.blog-header`:** Compact single-row white header with the TOTC diamond SVG (`stroke="#00FFF0"`, wordmark `fill="#5B5B5B"`), nav links (`Home` → `index.html`, `Courses` → `index.html#courses`, `Careers` → `index.html#features`, `Blog` → `blog.html`, `About Us` → `index.html#about`), circular avatar, `"Lina"`, and chevron. (Uses `.blog-header` rather than `.header` so `assets/style.css`'s `1024px` hamburger collapse does not trigger.)
-   - **`.blog-hero`:** `#EBF5FF` background, `"By Themadbrains in inspiration"`, `"Why Swift UI Should Be on the Radar of Every Mobile Developer"`, 3-line lorem description, `"Start learning now"` CTA button (matches the screenshot rather than `"Read more"`), and rounded photo (`news-featured.jpg`, `aspect-ratio: 780 / 527`).
+   - **`.blog-hero`:** `#EBF5FF` background, `"By Themadbrains in inspiration"`, `"Why Swift UI Should Be on the Radar of Every Mobile Developer"`, 3-line lorem description, `"Start learning now"` CTA button, and rounded photo (`news-featured.jpg`, `aspect-ratio: 780 / 527`).
    - **`.blog-reading`:** White section `"Reading blog list"` with 4 equal cards (`UX/UI`, `React`, `PHP`, `JavaScript`, `aspect-ratio: 356 / 327`) and centered frosted white labels near the bottom.
-   - **`.related-blog`:** `#EBF5FF` section `"Related Blog"` + `"See all"`, 2 side-by-side white cards (`aspect-ratio: 720 / 382` thumbnails), title `"Class adds $30 million to its balance sheet for a Zoom-friendly edtech solution"`, circular Lina avatar + `"Lina"` (no extra date line, matching screenshot), excerpt, `"Read more"` link, teal eye SVG + `251,232`, and bottom-right `<` / `>` square pagination buttons.
+   - **`.related-blog`:** `#EBF5FF` section `"Related Blog"` + `"See all"`, 2 side-by-side white cards (`aspect-ratio: 720 / 382` thumbnails), title `"Class adds $30 million to its balance sheet for a Zoom-friendly edtech solution"`, circular Lina avatar + `"Lina"`, excerpt, `"Read more"` link, teal eye SVG + `251,232`, and bottom-right `<` / `>` square pagination buttons.
    - **`.marketing-articles`:** White section `"Marketing Articles"` + `"See all"`, 4 equal cards in one row using 4 distinct thumbnails (`aspect-ratio: 334 / 238`), `Design` + `3 Month` metadata (`#A0A3B5` icons), `"AWS Certified solutions Architect"`, lorem description, Lina avatar + `"Lina"`, struck-through `$100` + teal `$80`. Note `.marketing-card__img--top` uses `object-position: center 20%` to keep subjects well-framed.
-   - **`.footer`:** Reuses `.footer` from `index.html`, with scoped `.blog-page .footer` rules in `assets/blog.css` keeping the brand row and newsletter form horizontal down to `361px` to match the reference screenshot.
+   - **`.footer`:** Reuses `.footer` from `index.html`, with scoped `.blog-page .footer` rules in `assets/blog.css` keeping the brand row and newsletter form horizontal down to `361px`.
+5. **Preserve the screenshot blueprint** for `login.html` & `register.html`:
+   - **Split layout (`.auth-layout`):** Full-height white canvas (`max-width: 1440px`) with left rounded classroom photo card (`.auth-media`, `border-radius: 29px` on desktop, dark bottom gradient scrim + `"Lorem Ipsum is simply"` title & subtitle) and right centered form panel (`.auth-panel__inner`, `max-width: 435px`).
+   - **Mode switch (`.auth-tabs`):** Centered pill switch (`rgba(73, 187, 189, 0.6)` track, `#49BBBD` active pill) linking `login.html` ↔ `register.html`.
+   - **Exact Figma copy preserved:** `"Welcome to lorem..!"`, `"Lorem Ipsum is simply dummy text of the printing and typesetting industry."`, `"Rememebr me"` checkbox label (exact design spelling), `"Forgot Password ?"` link, pill-shaped `#49BBBD` bordered inputs with visual eye-slash SVG on password inputs (0 JS), and right-aligned `#49BBBD` pill submit button.
+   - **Responsive behavior (`login.html` & `register.html`):** Side-by-side split down to `961px`; single-column stack with top banner photo card at `<= 960px`; compact spacing and full-width submit button at `<= 480px`, verified down to `320px`.
 
-### Responsive Behavior (`1920px` down to `320px`)
+### Responsive Behavior (`blog.html`, `1920px` down to `320px`)
 - **`1920px` down to `361px` (including `424px`):** Proportional `clamp(..., ...vw, ...)` scaling maintains the exact desktop multi-column layout at `424px`: single-row header, side-by-side hero, 4-column category cards, 2-column related cards, and 4-column marketing cards.
 - **`<= 360px` (`320px`):** `.blog-categories` and `.marketing-articles__grid` become `2×2`, `.related-blog__grid` stacks to 1 column, and `.footer .footer__form` stacks while keeping `.blog-header` on a single row.
 
@@ -77,33 +91,24 @@ This document gives the next AI complete context on the project state, changes a
 ## 4. Processes & Verification Notes
 
 ### How Previous Work Was Carried Out
-1. **Pixel & Asset Audit:** Read `index.html`, `assets/style.css`, and all local images in `assets/photos/`. Cropped and sampled RGB values/ratios directly from the reference screenshots (`451×624` and `440×358`) using PowerShell `System.Drawing` to confirm `#EBF5FF` soft backgrounds, `#252641` footer, `#00FFF0` + `#5B5B5B` header logo, and exact text strings.
-2. **Photo Sourcing:** Filtered Unsplash searches away from `plus.unsplash.com`, inspected downloaded images visually, verified dimensions, and recorded source URLs/credits in `blog.html`. (Note: Unsplash HTML/redirect pages returned HTTP `401`/`403` from CLI during metadata lookup; only verified photographer names were written, while the remaining 4 photos list their verified `images.unsplash.com` URLs and Unsplash License.)
-3. **Browser Verification & Windows Pitfall:**
-   - **Important Windows Gotcha:** Running `chrome.exe --headless --window-size=320,...` or `424,...` directly on Windows hits Windows' ~500px minimum desktop window width, causing Chrome to lay out the page at ~516px and crop the bitmap.
-   - **Working Approach:** Used a local Node.js (`v26.13.1`) HTTP static server + Chrome DevTools Protocol (`Emulation.setDeviceMetricsOverride` with `mobile: width <= 424` and `Page.captureScreenshot` with `captureBeyondViewport: true`) across `320`, `424`, `768`, `1024`, `1440`, and `1920px`.
-   - **Final Verified Checks:**
-     - `brokenImages: []` and `overflowEls: []` at all 6 widths.
-     - `scrollWidth <= innerWidth` (`320` at `320px`, `424` at `424px`).
-     - `navSingleRow: true` across all 6 widths.
-     - Grid columns: `4 / 2 / 4` at `424..1920px` and `2 / 1 / 2` at `320px`.
-     - `git diff` confirmed `assets/style.css` untouched and only line 39 modified in `index.html`.
+1. **Blog Page Audit & Verification:** Sampled colors/ratios from reference screenshots, sourced 6 free-license Unsplash photos, and verified via local Node.js static server + CDP (`Emulation.setDeviceMetricsOverride`) across `320`, `424`, `768`, `1024`, `1440`, and `1920px` (`brokenImages: []`, `overflowEls: []`, `navSingleRow: true`, `4 / 2 / 4` grids at `424..1920px` and `2 / 1 / 2` at `320px`).
+2. **Auth Pages Audit & Verification:** Sourced 2 portrait free-license classroom photos (`auth-login.jpg`, `auth-register.jpg`), implemented `login.html`, `register.html`, and `.auth-page`-scoped `assets/auth.css`, linked `index.html` header buttons, and verified via Node.js static server + headless Chrome CDP across `1920`, `1440`, `1024`, `768`, `424`, and `320px` (`scrollWidth === innerWidth` and `brokenImages: []` on all 12 captures, with visual screenshot inspection).
+3. **Windows Chrome Gotcha:** Running `chrome.exe --headless --window-size=320,...` directly on Windows hits Windows' ~500px minimum desktop window width; use CDP `Emulation.setDeviceMetricsOverride` (`mobile: width <= 424`) or Playwright instead.
 
 ---
 
 ## 5. Ready-to-Paste Prompt for the Next AI
 
 ```markdown
-You are continuing work on my static TOTC E-Learning website at `C:\Users\User\Documents\GitHub\e-learning-courses`.
-Read `AI_HANDOFF.md`, `blog.html`, `assets/blog.css`, `index.html`, and `assets/style.css` before making any edits.
+You are continuing work on my static TOTC E-Learning website (`e-learning-courses` repo on branch `ai-version`).
+Read `AI_HANDOFF.md`, `index.html`, `assets/style.css`, `blog.html`, `assets/blog.css`, `login.html`, `register.html`, and `assets/auth.css` before making any edits.
 
 Key rules:
-1. Plain HTML5 and CSS3 (plus vanilla JS only if requested for interactivity). No frameworks or build tools.
-2. Keep `assets/style.css` completely untouched. Keep `index.html` untouched except for its existing `href="blog.html"` link on line 39.
-3. Scope every blog CSS rule under `.blog-page` in `assets/blog.css` and reuse the `:root` tokens from `assets/style.css`.
-4. Preserve the existing desktop-proportioned multi-column layout from `1920px` down to `424px` (single-row header, side-by-side hero, 4-column Reading Blog List, 2-column Related Blog, 4-column Marketing Articles), switching to 2×2 / 1-column only at `<= 360px`.
-5. Before editing, list the exact files you will create or modify.
-6. Verify responsive rendering at `320`, `424`, `768`, `1024`, `1440`, and `1920px` using CDP `Emulation.setDeviceMetricsOverride` (`mobile: true` for narrow viewports) or Playwright rather than bare `chrome --window-size` on Windows (which floors around 500px). Check `scrollWidth <= innerWidth`, zero broken images, and visually inspect screenshots.
+1. Plain HTML5 and CSS3 (plus vanilla JS only if explicitly requested for interactivity). No frameworks or build tools.
+2. Keep `assets/style.css` untouched for subpage work. Keep `index.html` untouched except for existing/new navigation links.
+3. Scope every page-specific stylesheet under its body class (e.g., `.blog-page` in `assets/blog.css`, `.auth-page` in `assets/auth.css`) and reuse `:root` tokens from `assets/style.css`.
+4. Before editing, list the exact files you will create or modify.
+5. Verify responsive rendering at `320`, `424`, `768`, `1024`, `1440`, and `1920px` using CDP `Emulation.setDeviceMetricsOverride` (`mobile: true` for narrow viewports) or Playwright rather than bare `chrome --window-size` on Windows. Check `scrollWidth <= innerWidth`, zero broken images, and visually inspect screenshots.
 
 Next task:
 [DESCRIBE YOUR NEXT TASK HERE]
