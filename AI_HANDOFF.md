@@ -6,7 +6,7 @@ This document gives the next AI complete context on the project state, changes a
 
 ## 1. Repository & Tech Stack
 - **Stack:** Plain static HTML5 and CSS3 only (no frameworks, CSS preprocessors, bundlers, JavaScript, or external runtime dependencies).
-- **Fonts:** Google Fonts (`Poppins` primary, `Nunito Sans` secondary) loaded in `<head>` in `index.html`, `blog.html`, `login.html`, and `register.html`.
+- **Fonts:** Google Fonts (`Poppins` primary, `Nunito Sans` secondary) loaded in `<head>` in `index.html`, `blog.html`, `login.html`, `register.html`, and `membership.html`.
 
 ---
 
@@ -17,6 +17,7 @@ This document gives the next AI complete context on the project state, changes a
   - Line 39: `<a href="blog.html" class="header__link">Blog</a>`
   - Line 44: `<a href="login.html" class="btn btn--light">Login</a>`
   - Line 45: `<a href="register.html" class="btn btn--glass">Sign Up</a>`
+  - Line 62: `<a href="membership.html" class="btn btn--hero">Join for free</a>`
   - All other markup, course shelf accordion cards, sections, and footer remain intact.
 - **`assets/style.css`** (2,775 lines) — Holds all global `:root` tokens, base reset, utility classes, homepage layout, course shelf styles, and `.footer` styling. **Keep untouched for subpages** (scope page-specific styles in dedicated stylesheets).
 
@@ -32,10 +33,15 @@ This document gives the next AI complete context on the project state, changes a
   - `assets/photos/blog-video-call.jpg` (`900x506`, `https://images.unsplash.com/photo-1758874384722-ab97b4c9af89`)
 
 ### Reused Local Photos (`assets/photos/`)
-- `avatar-ux-class.jpg` (`600x393`) — Header user avatar (`Lina`), Related Blog author avatars, Marketing Articles author avatars.
-- `news-featured.jpg` (`600x387`) — Featured Hero desk/coffee photo, Related Blog Card 2 thumbnail, Marketing Articles Card 3 thumbnail.
+- `avatar-ux-class.jpg` (`600x393`) — Header user avatar (`Lina`) in `blog.html` & `membership.html`, Related Blog author avatars, Marketing Articles author avatars.
+- `news-featured.jpg` (`600x387`) — Featured Hero desk/coffee photo, Related Blog Card 2 thumbnail, Marketing Articles Card 3 thumbnail, and `Become a Teacher` / `Become a Coursector` card thumbnails in `membership.html`.
+- `testimonial-student.jpg` (`600x390`) — Student testimonial card portraits (`Bulkin Simons`) in `membership.html`.
 - `instructor-card.jpg` (`600x390`) — Related Blog Card 1 thumbnail (instructor at whiteboard).
 - `news-thumb-3.jpg` (`600x437`) — Marketing Articles Card 4 thumbnail (cat beside laptop).
+
+### Membership Page Files
+- **`membership.html`** (473 lines) — Standalone Membership page loading `assets/style.css` first and `assets/membership.css` second, wrapped in `<body class="membership-page">`.
+- **`assets/membership.css`** (720 lines) — Stylesheet scoped entirely under `.membership-page`, reusing `:root` tokens from `assets/style.css`.
 
 ### Login & Register Page Files
 - **`login.html`** (98 lines) — Standalone Login page loading `assets/style.css` and `assets/auth.css`, wrapped in `<body class="auth-page">`.
@@ -66,8 +72,8 @@ This document gives the next AI complete context on the project state, changes a
 - `--transition-base`: `0.25s ease`
 
 ### Strict Constraints
-1. **Do not modify `assets/style.css`** for subpages or add unscoped global rules in `assets/blog.css` / `assets/auth.css`. Every rule in `assets/blog.css` must remain prefixed with `.blog-page`, and every rule in `assets/auth.css` must remain prefixed with `.auth-page`.
-2. **Do not alter `index.html`** apart from preserving its page links (`blog.html` on line 39, `login.html` on line 44, `register.html` on line 45) unless adding links for newly created pages.
+1. **Do not modify `assets/style.css`** for subpages or add unscoped global rules in `assets/blog.css`, `assets/auth.css`, or `assets/membership.css`. Every rule in `assets/blog.css` must remain prefixed with `.blog-page`, every rule in `assets/auth.css` with `.auth-page`, and every rule in `assets/membership.css` with `.membership-page`.
+2. **Do not alter `index.html`** apart from preserving its page links (`blog.html` on line 39, `login.html` on line 44, `register.html` on line 45, `membership.html` on line 62) unless adding links for newly created pages.
 3. **Zero JavaScript by default:** Keep pages pure HTML5 + CSS3 unless interactivity is explicitly requested.
 4. **Preserve the screenshot blueprint** for `blog.html`:
    - **`.blog-header`:** Compact single-row white header with the TOTC diamond SVG (`stroke="#00FFF0"`, wordmark `fill="#5B5B5B"`), nav links (`Home` → `index.html`, `Courses` → `index.html#courses`, `Careers` → `index.html#features`, `Blog` → `blog.html`, `About Us` → `index.html#about`), circular avatar, `"Lina"`, and chevron. (Uses `.blog-header` rather than `.header` so `assets/style.css`'s `1024px` hamburger collapse does not trigger.)
@@ -81,6 +87,14 @@ This document gives the next AI complete context on the project state, changes a
    - **Mode switch (`.auth-tabs`):** Centered pill switch (`rgba(73, 187, 189, 0.6)` track, `#49BBBD` active pill) linking `login.html` ↔ `register.html`.
    - **Exact Figma copy preserved:** `"Welcome to lorem..!"`, `"Lorem Ipsum is simply dummy text of the printing and typesetting industry."`, `"Rememebr me"` checkbox label (exact design spelling), `"Forgot Password ?"` link, pill-shaped `#49BBBD` bordered inputs with visual eye-slash SVG on password inputs (0 JS), and right-aligned `#49BBBD` pill submit button.
    - **Responsive behavior (`login.html` & `register.html`):** Side-by-side split down to `961px`; single-column stack with top banner photo card at `<= 960px`; compact spacing and full-width submit button at `<= 480px`, verified down to `320px`.
+6. **Preserve the screenshot blueprint** for `membership.html`:
+   - **`.membership-header`:** Matches `.blog-header` (dark-wordmark TOTC SVG logo, nav links, `Lina` profile).
+   - **`.pricing-section`:** Teal underlined `"Affordable pricing"` heading + 3 pricing cards (`Like a pussy` `Free / FOREVER` with `"Try for free"`, elevated `Individual` `$24 / MONTH` with `BEST!` pill + amber checkmarks + `"Regular license"`, and `Corporate` `$12 / EDITOR` with mint checkmarks + `"Extended license"`).
+   - **`.coaching-banner`:** `#252641` rounded banner `"Online coaching lessons for remote learning."` + description + `"Start learning now"` button.
+   - **`.faq-section`:** 5 native `<details>`/`<summary>` accordion items (0 JS) with mint dots and item 4 `open` by default.
+   - **`.students-section`:** `#EBF5FF` section `"What our students have to say"` with 4 `"Bulkin Simons"` cards (`testimonial-student.jpg`) and `<` / `>` circular teal arrow buttons.
+   - **`.app-banner-wrap`:** Split `#EBF5FF` / `#FFFFFF` backdrop behind `#252641` bar `"APP is available for free"` with `Android APP` (`#29B9E7`) and `IOS APP` (`#49BBBD`) buttons.
+   - **`.apply-section`:** 2 side-by-side cards (`Become a Teacher` / `Become a Coursector`) with `news-featured.jpg`, description, and right-aligned `"Apply a Teacher"` / `"Apply a Coursector"` buttons, followed by `.footer`.
 
 ### Responsive Behavior (`blog.html`, `1920px` down to `320px`)
 - **`1920px` down to `361px` (including `424px`):** Proportional `clamp(..., ...vw, ...)` scaling maintains the exact desktop multi-column layout at `424px`: single-row header, side-by-side hero, 4-column category cards, 2-column related cards, and 4-column marketing cards.
@@ -93,7 +107,8 @@ This document gives the next AI complete context on the project state, changes a
 ### How Previous Work Was Carried Out
 1. **Blog Page Audit & Verification:** Sampled colors/ratios from reference screenshots, sourced 6 free-license Unsplash photos, and verified via local Node.js static server + CDP (`Emulation.setDeviceMetricsOverride`) across `320`, `424`, `768`, `1024`, `1440`, and `1920px` (`brokenImages: []`, `overflowEls: []`, `navSingleRow: true`, `4 / 2 / 4` grids at `424..1920px` and `2 / 1 / 2` at `320px`).
 2. **Auth Pages Audit & Verification:** Sourced 2 portrait free-license classroom photos (`auth-login.jpg`, `auth-register.jpg`), implemented `login.html`, `register.html`, and `.auth-page`-scoped `assets/auth.css`, linked `index.html` header buttons, and verified via Node.js static server + headless Chrome CDP across `1920`, `1440`, `1024`, `768`, `424`, and `320px` (`scrollWidth === innerWidth` and `brokenImages: []` on all 12 captures, with visual screenshot inspection).
-3. **Windows Chrome Gotcha:** Running `chrome.exe --headless --window-size=320,...` directly on Windows hits Windows' ~500px minimum desktop window width; use CDP `Emulation.setDeviceMetricsOverride` (`mobile: width <= 424`) or Playwright instead.
+3. **Membership Page Audit & Verification:** Implemented `membership.html` and `.membership-page`-scoped `assets/membership.css` (reusing `avatar-ux-class.jpg`, `testimonial-student.jpg`, and `news-featured.jpg`), linked Hero `"Join for free"` (`index.html` line 62) to `membership.html`, and verified via headless Chrome CDP across `1920`, `1440`, `1024`, `768`, `424`, and `320px` (`scrollWidth === innerWidth` and `brokenImages: []` on all 6 viewports, with visual screenshot inspection).
+4. **Windows Chrome Gotcha:** Running `chrome.exe --headless --window-size=320,...` directly on Windows hits Windows' ~500px minimum desktop window width; use CDP `Emulation.setDeviceMetricsOverride` (`mobile: width <= 424`) or Playwright instead.
 
 ---
 
@@ -101,12 +116,12 @@ This document gives the next AI complete context on the project state, changes a
 
 ```markdown
 You are continuing work on my static TOTC E-Learning website (`e-learning-courses` repo on branch `ai-version`).
-Read `AI_HANDOFF.md`, `index.html`, `assets/style.css`, `blog.html`, `assets/blog.css`, `login.html`, `register.html`, and `assets/auth.css` before making any edits.
+Read `AI_HANDOFF.md`, `index.html`, `assets/style.css`, `blog.html`, `assets/blog.css`, `login.html`, `register.html`, `assets/auth.css`, `membership.html`, and `assets/membership.css` before making any edits.
 
 Key rules:
 1. Plain HTML5 and CSS3 (plus vanilla JS only if explicitly requested for interactivity). No frameworks or build tools.
 2. Keep `assets/style.css` untouched for subpage work. Keep `index.html` untouched except for existing/new navigation links.
-3. Scope every page-specific stylesheet under its body class (e.g., `.blog-page` in `assets/blog.css`, `.auth-page` in `assets/auth.css`) and reuse `:root` tokens from `assets/style.css`.
+3. Scope every page-specific stylesheet under its body class (e.g., `.blog-page` in `assets/blog.css`, `.auth-page` in `assets/auth.css`, `.membership-page` in `assets/membership.css`) and reuse `:root` tokens from `assets/style.css`.
 4. Before editing, list the exact files you will create or modify.
 5. Verify responsive rendering at `320`, `424`, `768`, `1024`, `1440`, and `1920px` using CDP `Emulation.setDeviceMetricsOverride` (`mobile: true` for narrow viewports) or Playwright rather than bare `chrome --window-size` on Windows. Check `scrollWidth <= innerWidth`, zero broken images, and visually inspect screenshots.
 

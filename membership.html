@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOTC — Membership</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/membership.css">
+</head>
+<!--
+Reused local assets (assets/photos/):
+- avatar-ux-class.jpg: Header user avatar (Lina)
+- testimonial-student.jpg: Student testimonial card portraits (Bulkin Simons)
+- news-featured.jpg: Become a Teacher / Become a Coursector card photos
+-->
+<body class="membership-page">
+    <!-- Section 1: Header -->
+    <header class="membership-header">
+        <div class="container membership-header__inner flex align-center justify-between">
+            <a href="index.html" class="membership-header__logo flex align-center" aria-label="TOTC Home">
+                <svg xmlns="http://www.w3.org/2000/svg" width="114" height="83" viewBox="0 0 114 83" fill="none" aria-hidden="true">
+                    <mask id="stroke0_membership_header" fill="white">
+                        <path d="M37.2574 4.24264C39.6005 1.8995 43.3995 1.8995 45.7426 4.24264L78.7574 37.2574C81.1005 39.6005 81.1005 43.3995 78.7574 45.7426L45.7426 78.7574C43.3995 81.1005 39.6005 81.1005 37.2574 78.7574L4.24264 45.7426C1.8995 43.3995 1.8995 39.6005 4.24264 37.2574L37.2574 4.24264Z" />
+                    </mask>
+                    <path d="M4.24264 45.7426L37.2574 78.7574C39.6005 81.1005 43.3995 81.1005 45.7426 78.7574L78.7574 45.7426C81.1005 39.6005 81.1005 39.6005 78.7574 37.2574L45.7426 4.24264C43.3995 1.8995 39.6005 1.8995 37.2574 4.24264L4.24264 37.2574C1.8995 39.6005 1.8995 43.3995 4.24264 45.7426Z" stroke-width="4" stroke="#00FFF0" mask="url(#stroke0_membership_header)" />
+                    <path d="M40.144 29.536V33.92H34.192V52H28.72V33.92H22.768V29.536H40.144ZM54.7943 52.224C52.6823 52.224 50.7409 51.7333 48.9703 50.752C47.2209 49.7707 45.8236 48.4053 44.7783 46.656C43.7543 44.8853 43.2423 42.9013 43.2423 40.704C43.2423 38.5067 43.7543 36.5333 44.7783 34.784C45.8236 33.0347 47.2209 31.6693 48.9703 30.688C50.7409 29.7067 52.6823 29.216 54.7943 29.216C56.9062 29.216 58.8369 29.7067 60.5863 30.688C62.3569 31.6693 63.7436 33.0347 64.7463 34.784C65.7703 36.5333 66.2822 38.5067 66.2822 40.704C66.2822 42.9013 65.7703 44.8853 64.7463 46.656C63.7223 48.4053 62.3356 49.7707 60.5863 50.752C58.8369 51.7333 56.9062 52.224 54.7943 52.224ZM54.7943 47.232C56.5863 47.232 58.0156 46.6347 59.0823 45.44C60.1702 44.2453 60.7143 42.6667 60.7143 40.704C60.7143 38.72 60.1702 37.1413 59.0823 35.968C58.0156 34.7733 56.5863 34.176 54.7943 34.176C52.9809 34.176 51.5303 34.7627 50.4423 35.936C49.3756 37.1093 48.8423 38.6987 48.8423 40.704C48.8423 42.688 49.3756 44.2773 50.4423 45.472C51.5303 46.6453 52.9809 47.232 54.7943 47.232ZM86.7665 29.536V33.92H80.8145V52H75.3425V33.92H69.3905V29.536H86.7665ZM89.8647 40.736C89.8647 38.5173 90.3447 36.544 91.3047 34.816C92.2647 33.0667 93.5981 31.712 95.3047 30.752C97.0327 29.7707 98.9847 29.28 101.161 29.28C103.827 29.28 106.11 29.984 108.009 31.392C109.907 32.8 111.177 34.72 111.817 37.152H105.801C105.353 36.2133 104.713 35.4987 103.881 35.008C103.07 34.5173 102.142 34.272 101.097 34.272C99.4114 34.272 98.0461 34.8587 97.0007 36.032C95.9554 37.2053 95.4327 38.7733 95.4327 40.736C95.4327 42.6987 95.9554 44.2667 97.0007 45.44C98.0461 46.6133 99.4114 47.2 101.097 47.2C102.142 47.2 103.07 46.9547 103.881 46.464C104.713 45.9733 105.353 45.2587 105.801 44.32H111.817C111.177 46.752 109.907 48.672 108.009 50.08C106.11 51.4667 103.827 52.16 101.161 52.16C98.9847 52.16 97.0327 51.68 95.3047 50.72C93.5981 49.7387 92.2647 48.384 91.3047 46.656C90.3447 44.928 89.8647 42.9547 89.8647 40.736Z" fill="#5B5B5B" />
+                </svg>
+            </a>
+
+            <div class="membership-header__right flex align-center">
+                <nav class="membership-header__nav flex align-center" aria-label="Primary Navigation">
+                    <a href="index.html" class="membership-header__link">Home</a>
+                    <a href="index.html#courses" class="membership-header__link">Courses</a>
+                    <a href="index.html#features" class="membership-header__link">Careers</a>
+                    <a href="blog.html" class="membership-header__link">Blog</a>
+                    <a href="index.html#about" class="membership-header__link">About Us</a>
+                </nav>
+
+                <div class="membership-header__profile flex align-center">
+                    <img src="assets/photos/avatar-ux-class.jpg" alt="Lina" class="membership-header__avatar">
+                    <span class="membership-header__username">Lina</span>
+                    <svg class="membership-header__chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                        <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 2: Affordable Pricing -->
+        <section class="pricing-section">
+            <div class="container">
+                <header class="pricing-header text-center">
+                    <h1 class="pricing-title">Affordable pricing</h1>
+                </header>
+
+                <div class="pricing-grid">
+                    <!-- Free Plan -->
+                    <article class="pricing-card flex flex-column">
+                        <div class="pricing-card__head flex align-center justify-between">
+                            <span class="pricing-card__tier">Like a pussy</span>
+                        </div>
+
+                        <p class="pricing-card__price">
+                            <span class="pricing-card__amount">Free</span>
+                            <span class="pricing-card__period">/ FOREVER</span>
+                        </p>
+
+                        <ul class="pricing-card__features">
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--gray flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Components-driven system</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--gray flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Sales-boosting landing pages</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--gray flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Awesome Feather icons pack</span>
+                            </li>
+                        </ul>
+
+                        <a href="register.html" class="pricing-card__btn pricing-card__btn--outline flex align-center justify-center">
+                            Try for free
+                        </a>
+                    </article>
+
+                    <!-- Individual Plan (Featured) -->
+                    <article class="pricing-card pricing-card--featured flex flex-column">
+                        <div class="pricing-card__head flex align-center justify-between">
+                            <span class="pricing-card__tier flex align-center">
+                                <svg class="pricing-card__tier-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                                    <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 1.5c-2.67 0-6 1.34-6 3.5V14h12v-1c0-2.16-3.33-3.5-6-3.5Z"/>
+                                </svg>
+                                Individual
+                            </span>
+                            <span class="pricing-card__badge">BEST!</span>
+                        </div>
+
+                        <p class="pricing-card__price">
+                            <span class="pricing-card__amount">$24</span>
+                            <span class="pricing-card__period">/ MONTH</span>
+                        </p>
+
+                        <ul class="pricing-card__features">
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--amber flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Components-driven system</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--amber flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Sales-boosting landing pages</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--amber flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Awesome Feather icons pack</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--amber flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Themed into 3 different styles</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--amber flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Will help to learn Figma</span>
+                            </li>
+                        </ul>
+
+                        <a href="register.html" class="pricing-card__btn pricing-card__btn--solid flex align-center justify-center">
+                            Regular license
+                        </a>
+                    </article>
+
+                    <!-- Corporate Plan -->
+                    <article class="pricing-card flex flex-column">
+                        <div class="pricing-card__head flex align-center justify-between">
+                            <span class="pricing-card__tier flex align-center">
+                                <svg class="pricing-card__tier-icon" viewBox="0 0 18 16" fill="currentColor" aria-hidden="true">
+                                    <path d="M6.5 8a2.75 2.75 0 1 0 0-5.5 2.75 2.75 0 0 0 0 5.5Zm5.5.5a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Zm-5.5 1C3.9 9.5 1 10.8 1 13v1h11v-1c0-2.2-2.9-3.5-5.5-3.5Zm5.5.5c-.62 0-1.26.08-1.85.22.97.72 1.6 1.65 1.6 2.78v1H17v-1c0-1.76-2.34-3-5-3Z"/>
+                                </svg>
+                                Corporate
+                            </span>
+                        </div>
+
+                        <p class="pricing-card__price">
+                            <span class="pricing-card__amount">$12</span>
+                            <span class="pricing-card__period">/ EDITOR</span>
+                        </p>
+
+                        <ul class="pricing-card__features">
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--mint flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Components-driven system</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--mint flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Sales-boosting landing pages</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--mint flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Awesome Feather icons pack</span>
+                            </li>
+                            <li class="pricing-card__feature flex align-center">
+                                <span class="pricing-card__check pricing-card__check--mint flex align-center justify-center" aria-hidden="true">
+                                    <svg viewBox="0 0 12 10" fill="none"><path d="M1.5 5L4.5 8L10.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <span>Themed into 3 different styles</span>
+                            </li>
+                        </ul>
+
+                        <a href="register.html" class="pricing-card__btn pricing-card__btn--outline flex align-center justify-center">
+                            Extended license
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Online Coaching CTA Banner -->
+        <section class="coaching-banner-wrap">
+            <div class="container">
+                <div class="coaching-banner text-center">
+                    <h2 class="coaching-banner__title">Online coaching lessons for remote learning.</h2>
+                    <p class="coaching-banner__desc">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor
+                    </p>
+                    <a href="register.html" class="coaching-banner__btn">Start learning now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: FAQ Accordion -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="faq-section__title text-center">Online coaching lessons for remote learning</h2>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary class="faq-item__summary flex align-center justify-between">
+                            <span class="faq-item__head flex align-center">
+                                <span class="faq-item__dot" aria-hidden="true"></span>
+                                <span class="faq-item__question">Lorem ipsum dolor sit amet</span>
+                            </span>
+                            <svg class="faq-item__chevron" viewBox="0 0 14 8" fill="none" aria-hidden="true">
+                                <path d="M1 1L7 7L13 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="faq-item__body">
+                            <p class="faq-item__answer">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__summary flex align-center justify-between">
+                            <span class="faq-item__head flex align-center">
+                                <span class="faq-item__dot" aria-hidden="true"></span>
+                                <span class="faq-item__question">Consectetur adipiscing elit, sed do</span>
+                            </span>
+                            <svg class="faq-item__chevron" viewBox="0 0 14 8" fill="none" aria-hidden="true">
+                                <path d="M1 1L7 7L13 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="faq-item__body">
+                            <p class="faq-item__answer">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__summary flex align-center justify-between">
+                            <span class="faq-item__head flex align-center">
+                                <span class="faq-item__dot" aria-hidden="true"></span>
+                                <span class="faq-item__question">Eiusmod tempos Lorem ipsum</span>
+                            </span>
+                            <svg class="faq-item__chevron" viewBox="0 0 14 8" fill="none" aria-hidden="true">
+                                <path d="M1 1L7 7L13 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="faq-item__body">
+                            <p class="faq-item__answer">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item" open>
+                        <summary class="faq-item__summary flex align-center justify-between">
+                            <span class="faq-item__head flex align-center">
+                                <span class="faq-item__dot" aria-hidden="true"></span>
+                                <span class="faq-item__question">Lorem ipsum dolor sit amet</span>
+                            </span>
+                            <svg class="faq-item__chevron" viewBox="0 0 14 8" fill="none" aria-hidden="true">
+                                <path d="M1 1L7 7L13 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="faq-item__body">
+                            <p class="faq-item__answer">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor
+                            </p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-item__summary flex align-center justify-between">
+                            <span class="faq-item__head flex align-center">
+                                <span class="faq-item__dot" aria-hidden="true"></span>
+                                <span class="faq-item__question">Lorem ipsum dolor sit amet</span>
+                            </span>
+                            <svg class="faq-item__chevron" viewBox="0 0 14 8" fill="none" aria-hidden="true">
+                                <path d="M1 1L7 7L13 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </summary>
+                        <div class="faq-item__body">
+                            <p class="faq-item__answer">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempos Lorem ipsum dolor sitamet, consectetur adipiscing elit, sed do eiusmod tempor
+                            </p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: What Our Students Have To Say -->
+        <section class="students-section">
+            <div class="container">
+                <h2 class="students-section__title">What our students have to say</h2>
+
+                <div class="students-slider position-relative">
+                    <button type="button" class="students-slider__arrow students-slider__arrow--prev flex align-center justify-center" aria-label="Previous testimonials">
+                        <svg viewBox="0 0 10 16" fill="none" aria-hidden="true">
+                            <path d="M8.5 1.5L2 8L8.5 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+
+                    <div class="students-grid">
+                        <article class="student-card text-center">
+                            <img src="assets/photos/testimonial-student.jpg" alt="Bulkin Simons" class="student-card__avatar">
+                            <h3 class="student-card__name">Bulkin Simons</h3>
+                            <p class="student-card__quote">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmodadipiscing elit, sed do eiusmod
+                            </p>
+                        </article>
+
+                        <article class="student-card text-center">
+                            <img src="assets/photos/testimonial-student.jpg" alt="Bulkin Simons" class="student-card__avatar">
+                            <h3 class="student-card__name">Bulkin Simons</h3>
+                            <p class="student-card__quote">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmodadipiscing elit, sed do eiusmod
+                            </p>
+                        </article>
+
+                        <article class="student-card text-center">
+                            <img src="assets/photos/testimonial-student.jpg" alt="Bulkin Simons" class="student-card__avatar">
+                            <h3 class="student-card__name">Bulkin Simons</h3>
+                            <p class="student-card__quote">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmodadipiscing elit, sed do eiusmod
+                            </p>
+                        </article>
+
+                        <article class="student-card text-center">
+                            <img src="assets/photos/testimonial-student.jpg" alt="Bulkin Simons" class="student-card__avatar">
+                            <h3 class="student-card__name">Bulkin Simons</h3>
+                            <p class="student-card__quote">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmodadipiscing elit, sed do eiusmod
+                            </p>
+                        </article>
+                    </div>
+
+                    <button type="button" class="students-slider__arrow students-slider__arrow--next flex align-center justify-center" aria-label="Next testimonials">
+                        <svg viewBox="0 0 10 16" fill="none" aria-hidden="true">
+                            <path d="M1.5 1.5L8 8L1.5 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: APP Available For Free -->
+        <section class="app-banner-wrap">
+            <div class="container">
+                <div class="app-banner flex align-center justify-between">
+                    <h2 class="app-banner__title">APP is available for free</h2>
+
+                    <div class="app-banner__actions flex align-center">
+                        <a href="#footer" class="app-btn app-btn--android flex align-center justify-center">
+                            <svg class="app-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18C4.05 10.75 2.5 13.09 2.25 15.8h19.5c-.25-2.71-1.8-5.05-4.15-6.32ZM8.5 13.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/>
+                            </svg>
+                            <span>Android APP</span>
+                        </a>
+                        <a href="#footer" class="app-btn app-btn--ios flex align-center justify-center">
+                            <svg class="app-btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43Zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45Z"/>
+                            </svg>
+                            <span>IOS APP</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Become a Teacher / Coursector -->
+        <section class="apply-section">
+            <div class="container">
+                <div class="apply-grid">
+                    <article class="apply-card flex flex-column">
+                        <img
+                            src="assets/photos/news-featured.jpg"
+                            alt="Laptop and coffee cup on a wooden desk for online teaching"
+                            class="apply-card__img"
+                        >
+                        <h3 class="apply-card__title">Become a Teacher</h3>
+                        <p class="apply-card__desc">
+                            Class, launched less than a year ago by Blackboard co-founder Michael Chasen, integrates exclusively..
+                        </p>
+                        <div class="apply-card__actions flex justify-end">
+                            <a href="register.html" class="apply-card__btn">Apply a Teacher</a>
+                        </div>
+                    </article>
+
+                    <article class="apply-card flex flex-column">
+                        <img
+                            src="assets/photos/news-featured.jpg"
+                            alt="Laptop and coffee cup on a wooden desk for online course creation"
+                            class="apply-card__img"
+                        >
+                        <h3 class="apply-card__title">Become a Coursector</h3>
+                        <p class="apply-card__desc">
+                            Class, launched less than a year ago by Blackboard co-founder Michael Chasen, integrates exclusively..
+                        </p>
+                        <div class="apply-card__actions flex justify-end">
+                            <a href="register.html" class="apply-card__btn">Apply a Coursector</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sitewide Footer -->
+    <footer id="footer" class="footer text-center">
+        <div class="container flex flex-column align-center">
+            <div class="footer__brand flex align-center justify-center gap-30">
+                <a href="index.html" class="footer__logo flex align-center" aria-label="TOTC Home">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="114" height="83" viewBox="0 0 114 83" fill="none" aria-hidden="true">
+                        <mask id="stroke0_membership_footer" fill="white">
+                            <path d="M37.2574 4.24264C39.6005 1.8995 43.3995 1.8995 45.7426 4.24264L78.7574 37.2574C81.1005 39.6005 81.1005 43.3995 78.7574 45.7426L45.7426 78.7574C43.3995 81.1005 39.6005 81.1005 37.2574 78.7574L4.24264 45.7426C1.8995 43.3995 1.8995 39.6005 4.24264 37.2574L37.2574 4.24264Z" />
+                        </mask>
+                        <path d="M4.24264 45.7426L37.2574 78.7574C39.6005 81.1005 43.3995 81.1005 45.7426 78.7574L78.7574 45.7426C81.1005 39.6005 81.1005 39.6005 78.7574 37.2574L45.7426 4.24264C43.3995 1.8995 39.6005 1.8995 37.2574 4.24264L4.24264 37.2574C1.8995 39.6005 1.8995 43.3995 4.24264 45.7426Z" stroke-width="4" stroke="#26C1F2" mask="url(#stroke0_membership_footer)" />
+                        <path d="M40.144 29.536V33.92H34.192V52H28.72V33.92H22.768V29.536H40.144ZM54.7943 52.224C52.6823 52.224 50.7409 51.7333 48.9703 50.752C47.2209 49.7707 45.8236 48.4053 44.7783 46.656C43.7543 44.8853 43.2423 42.9013 43.2423 40.704C43.2423 38.5067 43.7543 36.5333 44.7783 34.784C45.8236 33.0347 47.2209 31.6693 48.9703 30.688C50.7409 29.7067 52.6823 29.216 54.7943 29.216C56.9062 29.216 58.8369 29.7067 60.5863 30.688C62.3569 31.6693 63.7436 33.0347 64.7463 34.784C65.7703 36.5333 66.2822 38.5067 66.2822 40.704C66.2822 42.9013 65.7703 44.8853 64.7463 46.656C63.7223 48.4053 62.3356 49.7707 60.5863 50.752C58.8369 51.7333 56.9062 52.224 54.7943 52.224ZM54.7943 47.232C56.5863 47.232 58.0156 46.6347 59.0823 45.44C60.1702 44.2453 60.7143 42.6667 60.7143 40.704C60.7143 38.72 60.1702 37.1413 59.0823 35.968C58.0156 34.7733 56.5863 34.176 54.7943 34.176C52.9809 34.176 51.5303 34.7627 50.4423 35.936C49.3756 37.1093 48.8423 38.6987 48.8423 40.704C48.8423 42.688 49.3756 44.2773 50.4423 45.472C51.5303 46.6453 52.9809 47.232 54.7943 47.232ZM86.7665 29.536V33.92H80.8145V52H75.3425V33.92H69.3905V29.536H86.7665ZM89.8647 40.736C89.8647 38.5173 90.3447 36.544 91.3047 34.816C92.2647 33.0667 93.5981 31.712 95.3047 30.752C97.0327 29.7707 98.9847 29.28 101.161 29.28C103.827 29.28 106.11 29.984 108.009 31.392C109.907 32.8 111.177 34.72 111.817 37.152H105.801C105.353 36.2133 104.713 35.4987 103.881 35.008C103.07 34.5173 102.142 34.272 101.097 34.272C99.4114 34.272 98.0461 34.8587 97.0007 36.032C95.9554 37.2053 95.4327 38.7733 95.4327 40.736C95.4327 42.6987 95.9554 44.2667 97.0007 45.44C98.0461 46.6133 99.4114 47.2 101.097 47.2C102.142 47.2 103.07 46.9547 103.881 46.464C104.713 45.9733 105.353 45.2587 105.801 44.32H111.817C111.177 46.752 109.907 48.672 108.009 50.08C106.11 51.4667 103.827 52.16 101.161 52.16C98.9847 52.16 97.0327 51.68 95.3047 50.72C93.5981 49.7387 92.2647 48.384 91.3047 46.656C90.3447 44.928 89.8647 42.9547 89.8647 40.736Z" fill="white" />
+                    </svg>
+                </a>
+                <span class="footer__divider" aria-hidden="true"></span>
+                <p class="footer__tagline">Virtual Class for Zoom</p>
+            </div>
+
+            <div class="footer__newsletter">
+                <p class="footer__newsletter-title">Subscribe to get our Newsletter</p>
+                <form class="footer__form flex align-center justify-center gap-20" action="#footer">
+                    <label for="membership-newsletter-email" class="sr-only">Your Email</label>
+                    <input
+                        id="membership-newsletter-email"
+                        type="email"
+                        class="footer__input"
+                        placeholder="Your Email"
+                        required
+                    >
+                    <button type="submit" class="btn btn--subscribe">Subscribe</button>
+                </form>
+            </div>
+
+            <nav class="footer__links flex align-center justify-center flex-wrap gap-20" aria-label="Footer Legal Navigation">
+                <a href="index.html#about" class="footer__link">Careers</a>
+                <span class="footer__sep" aria-hidden="true">|</span>
+                <a href="index.html#about" class="footer__link">Privacy Policy</a>
+                <span class="footer__sep" aria-hidden="true">|</span>
+                <a href="index.html#about" class="footer__link">Terms &amp; Conditions</a>
+            </nav>
+
+            <p class="footer__copyright">© 2021 Class Technologies Inc.</p>
+        </div>
+    </footer>
+</body>
+</html>
